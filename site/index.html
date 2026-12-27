@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="Browse a curated, searchable index of Lateral podcast questions and clues.">
+  <title>LATERAL / QUESTION ARCHIVE</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to archive</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Lateral Question Archive home">LATERAL / QUESTION ARCHIVE</a>
+  </header>
+
+  <main id="main">
+    <div class="archive-stats" aria-label="Archive totals">
+      <div><strong id="episode-total">—</strong><span>episodes</span></div>
+      <div><strong id="question-total">—</strong><span>questions</span></div>
+      <div><strong id="guest-total">—</strong><span>guest names</span></div>
+    </div>
+
+    <section class="archive-section" id="browse" aria-labelledby="browse-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE ARCHIVE</p>
+          <h2 id="browse-title">Find a question</h2>
+        </div>
+        <button class="button button-outline" id="random-button" type="button"><span aria-hidden="true">✳</span> Surprise me</button>
+      </div>
+
+      <div class="filter-panel">
+        <label class="search-field" for="search-input">
+          <span class="field-label">Search the archive</span>
+          <span class="input-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" autocomplete="off" enterkeyhint="search" placeholder="Try a clue, answer, guest, or phrase…"></span>
+        </label>
+        <label for="episode-filter"><span class="field-label">Episode</span>
+          <select id="episode-filter"><option value="">All episodes</option></select>
+        </label>
+        <label for="type-filter"><span class="field-label">Segment type</span>
+          <select id="type-filter">
+            <option value="">All types</option>
+            <option value="opening_teaser">Opening teaser</option>
+            <option value="main">Main question</option>
+            <option value="bonus">Bonus</option>
+          </select>
+        </label>
+        <button class="clear-button" id="clear-button" type="button">Clear filters</button>
+      </div>
+
+      <div class="results-bar">
+        <p id="results-status" role="status" aria-live="polite">Loading the archive…</p>
+        <span class="data-note">Questions and answers are verbatim · clues are paraphrased</span>
+        <p id="focus-announcer" class="sr-only" aria-live="polite"></p>
+      </div>
+      <div id="question-list" class="question-list"></div>
+      <div class="load-more-wrap"><button class="button button-outline" id="load-more" type="button" hidden>Show more questions</button></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <span aria-hidden="true">∅</span><h3>No questions found</h3><p>Try a different search or clear one of the filters.</p>
+      </div>
+    </section>
+
+    <section class="archive-note" aria-labelledby="about-title">
+      <div class="note-symbol" aria-hidden="true">i</div>
+      <div>
+        <p class="eyebrow">ABOUT THIS PROJECT</p>
+        <h2 id="about-title">Questions from the official transcripts.</h2>
+        <p>Question and answer wording is transcribed verbatim; clue notes are concise paraphrases. This archive stores no rankings and links back to each official episode page. Its data is bundled locally; the site makes no network calls and needs no account or API key.</p>
+        <details class="webmcp-info">
+          <summary>About AI-agent tools (WebMCP)</summary>
+          <p>This page offers three read-only tools to compatible WebMCP agents: list episodes, search questions, and retrieve one question record. Chrome does not show page tools in a universal browser menu; an AI agent or WebMCP client must discover them.</p>
+          <p id="agent-tools-status" class="agent-tools-status" role="status">Checking WebMCP API and tool registration…</p>
+          <p class="agent-tools-help">For Chrome, use Chromium 146 or later, enable <code>chrome://flags/#enable-webmcp-testing</code>, relaunch, and open this page over HTTPS. To inspect tools in DevTools Console, run <code>document.modelContext?.getTools ? await document.modelContext.getTools() : 'WebMCP API unavailable'</code>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>LATERAL / QUESTION ARCHIVE</span>
+    <span>Independent, unofficial fan reference · <a href="https://lateralcast.com/episodes/" target="_blank" rel="noopener noreferrer">Official episode archive ↗</a></span>
+  </footer>
+</body>
+</html>
