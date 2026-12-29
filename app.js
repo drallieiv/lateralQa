@@ -172,6 +172,10 @@
   }
 
   fillEpisodeFilter();
+  const requestedEpisode = new URLSearchParams(window.location.search).get('episode');
+  if (requestedEpisode && /^\d+$/.test(requestedEpisode) && episodeByNumber.has(Number(requestedEpisode))) {
+    episodeFilter.value = String(Number(requestedEpisode));
+  }
   document.getElementById('episode-total').textContent = String(episodes.length);
   document.getElementById('question-total').textContent = String(questions.length);
   const guests = new Set(episodes.flatMap(episode => episode.guests || []));

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="Browse Lateral podcast guests alphabetically and see every episode they appeared in.">
+  <title>Guests / LATERAL QUESTION ARCHIVE</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./directory.js"></script>
+</head>
+<body class="directory-page">
+  <a class="skip-link" href="#main">Skip to guests</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Lateral Question Archive home">LATERAL / QUESTION ARCHIVE</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./">Questions</a>
+      <a href="./episodes.html">Episodes</a>
+      <a href="./guests.html" aria-current="page">Guests</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="directory-section" aria-labelledby="page-title">
+      <p class="eyebrow">THE ARCHIVE</p>
+      <div class="directory-heading">
+        <div><h1 id="page-title">Guests</h1><p class="directory-intro">Browse alphabetically to see every episode each guest appeared in.</p></div>
+        <p class="directory-count" id="guest-directory-count" role="status">Loading guests…</p>
+      </div>
+      <nav id="alphabet-index" class="alphabet-index" aria-label="Jump to guest names by letter"></nav>
+      <div id="guest-list" class="guest-directory" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <span>LATERAL / QUESTION ARCHIVE</span>
+    <span>Independent, unofficial fan reference · <a href="https://lateralcast.com/episodes/" target="_blank" rel="noopener noreferrer">Official episode archive ↗</a></span>
+  </footer>
+</body>
+</html>

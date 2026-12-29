@@ -14,13 +14,18 @@
   <a class="skip-link" href="#main">Skip to archive</a>
   <header class="topbar">
     <a class="brand" href="./" aria-label="Lateral Question Archive home">LATERAL / QUESTION ARCHIVE</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./" aria-current="page">Questions</a>
+      <a href="./episodes.html">Episodes</a>
+      <a href="./guests.html">Guests</a>
+    </nav>
   </header>
 
   <main id="main">
     <div class="archive-stats" aria-label="Archive totals">
-      <div><strong id="episode-total">—</strong><span>episodes</span></div>
+      <a class="stat-link" href="./episodes.html"><strong id="episode-total">—</strong><span>episodes</span></a>
       <div><strong id="question-total">—</strong><span>questions</span></div>
-      <div><strong id="guest-total">—</strong><span>guest names</span></div>
+      <a class="stat-link" href="./guests.html"><strong id="guest-total">—</strong><span>guest names</span></a>
     </div>
 
     <section class="archive-section" id="browse" aria-labelledby="browse-title">
@@ -33,10 +38,10 @@
       </div>
 
       <div class="filter-panel">
-        <label class="search-field" for="search-input">
-          <span class="field-label">Search the archive</span>
-          <span class="input-wrap"><span class="search-icon" aria-hidden="true">⌕</span><input id="search-input" type="search" autocomplete="off" enterkeyhint="search" placeholder="Try a clue, answer, guest, or phrase…"></span>
-        </label>
+        <div class="search-field">
+          <label class="field-label" for="search-input">Search the archive</label>
+          <input id="search-input" type="search" autocomplete="off" enterkeyhint="search" placeholder="Try a question, clue, guest, or phrase…">
+        </div>
         <label for="episode-filter"><span class="field-label">Episode</span>
           <select id="episode-filter"><option value="">All episodes</option></select>
         </label>

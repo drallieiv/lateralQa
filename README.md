@@ -1,8 +1,8 @@
 # Lateral Question Archive — static site package
 
-A no-build, no-backend static website for browsing the curated `Lateral with Tom Scott` Q&A dataset. Search covers question wording, answers, clue notes, guests, and episode titles; filters narrow by episode and segment type. Clue notes and answers can be revealed on demand.
+A no-build, no-backend static website for browsing the curated `Lateral with Tom Scott` Q&A dataset. The Questions page searches question wording, answers, clue notes, guests, and episode titles; filters narrow by episode and segment type. The Episodes page lists releases newest first with externally hosted episode artwork, guests, dates, and official episode links. Artwork is loaded directly from `https://lateralcast.com/episodes/images/<number>.webp`. The Guests page groups guests alphabetically and includes an A–Z jump index to each initial. Clue notes and answers can be revealed on demand.
 
-Question and answer wording is verbatim from authorized transcript pages; clue notes are paraphrased. No ranking data is included. Episode metadata links back to the official episode pages.
+Question and answer wording is verbatim from authorized transcript pages; clue notes are paraphrased. No ranking data is included. Episode titles and episode-detail buttons link to the official episode pages. Spotify episode URLs are sourced from the public player embeds on the official episode pages and bundled in `spotify-data.js` for the archive's question experience.
 
 ## Publish with GitHub Pages
 
@@ -16,7 +16,7 @@ You can also deploy the extracted folder to any static host. For a local preview
 
 ## Update the bundled data
 
-Merge a reviewed batch and rebuild the data exports from the project root, then run `python3 build_site.py`. The site script refreshes `site/data.js` and `lateral-site.zip`. The generated site remains self-contained and can also be opened directly as a local `index.html` file.
+Merge a reviewed batch and rebuild the data exports from the project root, then run `python3 build_site.py`. The site script refreshes `site/data.js`, `site/spotify-data.js`, and `lateral-site.zip` using the canonical dataset plus `spotify_links.json`. The generated site remains self-contained and can also be opened directly as a local `index.html` file.
 
 ## WebMCP
 

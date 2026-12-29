@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="Browse all Lateral podcast episodes, guests, dates, and Spotify links.">
+  <title>Episodes / LATERAL QUESTION ARCHIVE</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data.js"></script>
+  <script defer src="./spotify-data.js"></script>
+  <script defer src="./directory.js"></script>
+</head>
+<body class="directory-page">
+  <a class="skip-link" href="#main">Skip to episodes</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Lateral Question Archive home">LATERAL / QUESTION ARCHIVE</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./">Questions</a>
+      <a href="./episodes.html" aria-current="page">Episodes</a>
+      <a href="./guests.html">Guests</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="directory-section" aria-labelledby="page-title">
+      <p class="eyebrow">THE ARCHIVE</p>
+      <div class="directory-heading">
+        <div><h1 id="page-title">Episodes</h1><p class="directory-intro">Every episode, newest first, with guests, release dates, and links to its questions and official episode page.</p></div>
+        <p class="directory-count" id="episode-directory-count" role="status">Loading episodes…</p>
+      </div>
+      <div id="episode-list" class="episode-directory" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <span>LATERAL / QUESTION ARCHIVE</span>
+    <span>Independent, unofficial fan reference · <a href="https://lateralcast.com/episodes/" target="_blank" rel="noopener noreferrer">Official episode archive ↗</a></span>
+  </footer>
+</body>
+</html>
