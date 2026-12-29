@@ -1992,6 +1992,435 @@ window.LATERAL_DATA = {
         "Bill Sunderland"
       ],
       "source_url": "https://lateralcast.com/episodes/40/"
+    },
+    {
+      "episode_number": 39,
+      "title": "Dare you brave this shopping mall?",
+      "date": "2023-07-07",
+      "guests": [
+        "Ruth Amos",
+        "Shawn Brown",
+        "Dani Siller"
+      ],
+      "source_url": "https://lateralcast.com/episodes/39/"
+    },
+    {
+      "episode_number": 38,
+      "title": "Edward's buried paint",
+      "date": "2023-06-30",
+      "guests": [
+        "Sam Denby",
+        "Adam Chase",
+        "Ben Doyle"
+      ],
+      "source_url": "https://lateralcast.com/episodes/38/"
+    },
+    {
+      "episode_number": 37,
+      "title": "Keep left at the quarry",
+      "date": "2023-06-23",
+      "guests": [
+        "Jeremy Fielding",
+        "Estefannie",
+        "Inés Dawson"
+      ],
+      "source_url": "https://lateralcast.com/episodes/37/"
+    },
+    {
+      "episode_number": 36,
+      "title": "The no-show French king",
+      "date": "2023-06-16",
+      "guests": [
+        "Annie Rauwerda",
+        "J. Draper",
+        "Geoff Marshall"
+      ],
+      "source_url": "https://lateralcast.com/episodes/36/"
+    },
+    {
+      "episode_number": 35,
+      "title": "Selfies with number 57",
+      "date": "2023-06-09",
+      "guests": [
+        "Emily the Engineer",
+        "Wren Weichman",
+        "Kip Heath"
+      ],
+      "source_url": "https://lateralcast.com/episodes/35/"
+    },
+    {
+      "episode_number": 34,
+      "title": "Six unnecessary doorknobs",
+      "date": "2023-06-02",
+      "guests": [
+        "Melissa Fernandes",
+        "Sabrina Cruz",
+        "Taha Khan"
+      ],
+      "source_url": "https://lateralcast.com/episodes/34/"
+    },
+    {
+      "episode_number": 33,
+      "title": "Crooked camel competitions",
+      "date": "2023-05-26",
+      "guests": [
+        "Bill Sunderland",
+        "Dani Siller",
+        "Amelie Brodeur"
+      ],
+      "source_url": "https://lateralcast.com/episodes/33/"
+    },
+    {
+      "episode_number": 32,
+      "title": "Losing golf balls for fun",
+      "date": "2023-05-19",
+      "guests": [
+        "Xyla Foxlin",
+        "Jordan Harrod",
+        "Becky Stern"
+      ],
+      "source_url": "https://lateralcast.com/episodes/32/"
+    },
+    {
+      "episode_number": 31,
+      "title": "The genius of cheese slices",
+      "date": "2023-05-12",
+      "guests": [
+        "Brian McManus",
+        "Sarah Renae Clark",
+        "Nicholas Johnson"
+      ],
+      "source_url": "https://lateralcast.com/episodes/31/"
+    },
+    {
+      "episode_number": 30,
+      "title": "The orchestrated in-joke",
+      "date": "2023-05-05",
+      "guests": [
+        "Mark Rober",
+        "Virginia Schutte",
+        "Jabrils"
+      ],
+      "source_url": "https://lateralcast.com/episodes/30/"
+    },
+    {
+      "episode_number": 29,
+      "title": "The passenger going nowhere",
+      "date": "2023-04-28",
+      "guests": [
+        "Emily the Engineer",
+        "Wren Weichman",
+        "Kip Heath"
+      ],
+      "source_url": "https://lateralcast.com/episodes/29/"
+    },
+    {
+      "episode_number": 28,
+      "title": "An 'out of this world' lecture",
+      "date": "2023-04-21",
+      "guests": [
+        "Melissa Fernandes",
+        "Sabrina Cruz",
+        "Taha Khan"
+      ],
+      "source_url": "https://lateralcast.com/episodes/28/"
+    },
+    {
+      "episode_number": 27,
+      "title": "Extra-green cat trees",
+      "date": "2023-04-14",
+      "guests": [
+        "Bill Sunderland",
+        "Dani Siller",
+        "Amelie Brodeur"
+      ],
+      "source_url": "https://lateralcast.com/episodes/27/"
+    },
+    {
+      "episode_number": 26,
+      "title": "The car crash 'dummy'",
+      "date": "2023-04-07",
+      "guests": [
+        "Xyla Foxlin",
+        "Jordan Harrod",
+        "Becky Stern"
+      ],
+      "source_url": "https://lateralcast.com/episodes/26/"
+    },
+    {
+      "episode_number": 25,
+      "title": "A deliberately bad program",
+      "date": "2023-03-31",
+      "guests": [
+        "Brian McManus",
+        "Sarah Renae Clark",
+        "Nicholas Johnson"
+      ],
+      "source_url": "https://lateralcast.com/episodes/25/"
+    },
+    {
+      "episode_number": 24,
+      "title": "The coins buried with Sinatra",
+      "date": "2023-03-24",
+      "guests": [
+        "Mark Rober",
+        "Jabrils",
+        "Virginia Schutte"
+      ],
+      "source_url": "https://lateralcast.com/episodes/24/"
+    },
+    {
+      "episode_number": 23,
+      "title": "Naval gazing",
+      "date": "2023-03-17",
+      "guests": [
+        "Karen Kavett",
+        "Rebecca Smethurst",
+        "Stuart Ashen"
+      ],
+      "source_url": "https://lateralcast.com/episodes/23/"
+    },
+    {
+      "episode_number": 22,
+      "title": "A carousel's little secret",
+      "date": "2023-03-10",
+      "guests": [
+        "Saf AhmedMia",
+        "Ali Spagnola",
+        "Mehdi Sadaghdar"
+      ],
+      "source_url": "https://lateralcast.com/episodes/22/"
+    },
+    {
+      "episode_number": 21,
+      "title": "The bandit that gives back",
+      "date": "2023-03-03",
+      "guests": [
+        "Sabrina Cruz",
+        "Melissa Fernandes",
+        "Taha Khan"
+      ],
+      "source_url": "https://lateralcast.com/episodes/21/"
+    },
+    {
+      "episode_number": 20,
+      "title": "The rigged JFK election",
+      "date": "2023-02-24",
+      "guests": [
+        "William Osman",
+        "Dani Siller",
+        "Bill Sunderland"
+      ],
+      "source_url": "https://lateralcast.com/episodes/20/"
+    },
+    {
+      "episode_number": 19,
+      "title": "315,000 obsolete index cards",
+      "date": "2023-02-17",
+      "guests": [
+        "Cleo Abram",
+        "Simone Giertz",
+        "Devin Stone"
+      ],
+      "source_url": "https://lateralcast.com/episodes/19/"
+    },
+    {
+      "episode_number": 18,
+      "title": "Making cosplay worthwhile",
+      "date": "2023-02-10",
+      "guests": [
+        "Jay Foreman",
+        "Kip Heath",
+        "Jason Slaughter"
+      ],
+      "source_url": "https://lateralcast.com/episodes/18/"
+    },
+    {
+      "episode_number": 17,
+      "title": "Some 3-D movies from 1903",
+      "date": "2023-02-03",
+      "guests": [
+        "Karen Kavett",
+        "Rebecca Smethurst",
+        "Stuart Ashen"
+      ],
+      "source_url": "https://lateralcast.com/episodes/17/"
+    },
+    {
+      "episode_number": 16,
+      "title": "The 2-year-old newborn",
+      "date": "2023-01-27",
+      "guests": [
+        "AhmedMia (SuperSaf)",
+        "Ali Spagnola",
+        "Mehdi Sadaghdar (ElectroBOOM)"
+      ],
+      "source_url": "https://lateralcast.com/episodes/16/"
+    },
+    {
+      "episode_number": 15,
+      "title": "Elfrida, dog detective",
+      "date": "2023-01-20",
+      "guests": [
+        "Sabrina Cruz",
+        "Melissa Fernandes",
+        "Taha Khan"
+      ],
+      "source_url": "https://lateralcast.com/episodes/15/"
+    },
+    {
+      "episode_number": 14,
+      "title": "A flaming good flight",
+      "date": "2023-01-13",
+      "guests": [
+        "Dani Siller",
+        "Bill Sunderland",
+        "William Osman"
+      ],
+      "source_url": "https://lateralcast.com/episodes/14/"
+    },
+    {
+      "episode_number": 13,
+      "title": "A glassware tax affair",
+      "date": "2023-01-06",
+      "guests": [
+        "Cleo Abram",
+        "Simone Giertz",
+        "Devin Stone"
+      ],
+      "source_url": "https://lateralcast.com/episodes/13/"
+    },
+    {
+      "episode_number": 12,
+      "title": "The most-kissed woman in history",
+      "date": "2022-12-30",
+      "guests": [
+        "Trace Dominguez",
+        "Nahre Sol",
+        "Jordan Harrod"
+      ],
+      "source_url": "https://lateralcast.com/episodes/12/"
+    },
+    {
+      "episode_number": 11,
+      "title": "Who uses the 10-08-42 rule?",
+      "date": "2022-12-23",
+      "guests": [
+        "Rowan Ellis",
+        "Vanessa Hill",
+        "Grady Hillhouse"
+      ],
+      "source_url": "https://lateralcast.com/episodes/11/"
+    },
+    {
+      "episode_number": 10,
+      "title": "The day that cost $700m",
+      "date": "2022-12-16",
+      "guests": [
+        "Marques Brownlee",
+        "Wren Weichman",
+        "Hayley Loren"
+      ],
+      "source_url": "https://lateralcast.com/episodes/10/"
+    },
+    {
+      "episode_number": 9,
+      "title": "The purple seats mystery",
+      "date": "2022-12-09",
+      "guests": [
+        "Corry Will",
+        "Luke Cutforth",
+        "Jade Tan-Holmes"
+      ],
+      "source_url": "https://lateralcast.com/episodes/9/"
+    },
+    {
+      "episode_number": 8,
+      "title": "What Liechtenstein shares with England",
+      "date": "2022-12-02",
+      "guests": [
+        "Brady Haran",
+        "Mary Spender",
+        "Eric Johnson"
+      ],
+      "source_url": "https://lateralcast.com/episodes/8/"
+    },
+    {
+      "episode_number": 7,
+      "title": "The brilliant burger chain ruse",
+      "date": "2022-11-25",
+      "guests": [
+        "Dani Siller",
+        "Bill Sunderland",
+        "Matt Parker"
+      ],
+      "source_url": "https://lateralcast.com/episodes/7/"
+    },
+    {
+      "episode_number": 6,
+      "title": "Solve a 13th Century murder!",
+      "date": "2022-11-18",
+      "guests": [
+        "Trace Dominguez",
+        "Nahre Sol",
+        "Jordan Harrod"
+      ],
+      "source_url": "https://lateralcast.com/episodes/6/"
+    },
+    {
+      "episode_number": 5,
+      "title": "When time goes up to 30 o'clock",
+      "date": "2022-11-11",
+      "guests": [
+        "Rowan Ellis",
+        "Vanessa Hill",
+        "Grady Hillhouse"
+      ],
+      "source_url": "https://lateralcast.com/episodes/5/"
+    },
+    {
+      "episode_number": 4,
+      "title": "The currency that cuts crime",
+      "date": "2022-11-04",
+      "guests": [
+        "Marques Brownlee",
+        "Hayley Loren",
+        "Wren Weichman"
+      ],
+      "source_url": "https://lateralcast.com/episodes/4/"
+    },
+    {
+      "episode_number": 3,
+      "title": "Why did 1959's album charts vanish?",
+      "date": "2022-10-28",
+      "guests": [
+        "Jade Tan-Holmes",
+        "Corry Will",
+        "Luke Cutforth"
+      ],
+      "source_url": "https://lateralcast.com/episodes/3/"
+    },
+    {
+      "episode_number": 2,
+      "title": "What was measured in 'gillettes'?",
+      "date": "2022-10-21",
+      "guests": [
+        "Brady Haran",
+        "Mary Spender",
+        "Eric Johnson"
+      ],
+      "source_url": "https://lateralcast.com/episodes/2/"
+    },
+    {
+      "episode_number": 1,
+      "title": "The elevator where you're \"born again\"",
+      "date": "2022-10-14",
+      "guests": [
+        "Matt Parker",
+        "Bill Sunderland",
+        "Dani Siller"
+      ],
+      "source_url": "https://lateralcast.com/episodes/1/"
     }
   ],
   "questions": [
@@ -17395,6 +17824,3375 @@ window.LATERAL_DATA = {
         "Doing so saved him from carrying it back from the station."
       ],
       "answer": "Scott: Yes. He knew the exact point to throw the briefcase out so that it would land in his garden. And then that meant he didn't have to carry it. Didn't have to carry it from the station."
+    },
+    {
+      "question_id": "39-01",
+      "episode_number": 39,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which part of the human body doesn't actually exist?",
+      "clues": [
+        "The answer is a familiar eye feature that is an opening rather than a piece of tissue.",
+        "Because it is a hole, it cannot be dissected as a separate solid structure."
+      ],
+      "answer": "Tom: Exactly, the pupil of the eye"
+    },
+    {
+      "question_id": "39-02",
+      "episode_number": 39,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1969, Skamania County in Washington, USA made it illegal to hunt something. What was it, and why is that not a silly law?",
+      "clues": [
+        "The county banned hunting the legendary creature Bigfoot.",
+        "The law was intended to discourage people with guns from shooting at vaguely human-shaped figures."
+      ],
+      "answer": "Tom: Yes, in 1969, Skamania County in Washington banned the hunting of Bigfoot to help save lives."
+    },
+    {
+      "question_id": "39-03",
+      "episode_number": 39,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 1852, a relaunch party – featuring sword swallowers, fire eaters and singers – was thrown to promote a new shopping arcade. You could even buy trinkets that celebrated your courage by visiting. What made shopping there a test of the nerve?",
+      "clues": [
+        "The arcade was an underground pedestrian tunnel beneath the Thames.",
+        "Victorian visitors considered travelling beneath the river dangerous and bought keepsakes to mark their bravery."
+      ],
+      "answer": "Shawn: So yeah. And some of the trinkets that they had, they sold there were pin cushions and snuff boxes. And they were specifically sort of marketed as trophies to show off your bravery for basically being a Victorian person who'd travelled underneath a river. That seemingly yeah, that was sort of a thing that was seen as a dangerous or... an unusual thing to do."
+    },
+    {
+      "question_id": "39-04",
+      "episode_number": 39,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Legend is a 2015 film about the Kray twins, some notorious London gangsters. After a poor review by The Guardian newspaper, why were two stars prominently displayed at the top-centre of the film's poster?",
+      "clues": [
+        "The poster placed the low rating beside the twins' heads.",
+        "Their heads covered the expected stars from another, more positive review, making the two-star review look like an extra set of stars."
+      ],
+      "answer": "Tom: They have just put the two stars right in the middle next to their heads, with a four-star above and a four-star below where their necks give a bit more room. And they have just covered up... what you would assume would be two other stars that aren't actually there with their heads."
+    },
+    {
+      "question_id": "39-05",
+      "episode_number": 39,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 1985, 101 people accepted an invitation from Michael Detnaw of Flagship International Sports TV to attend the sold-out Redskins v Bengals football game. Those 101 people soon found out – to their dismay – that they all had something in common. What was it?",
+      "clues": [
+        "The invitation was a police sting using a fictitious sports organization.",
+        "The guests who showed up were wanted criminals targeted by the Fugitive Investigative Strike Team."
+      ],
+      "answer": "Ruth: So that was how the police caught 101 criminals by inviting them to a football game."
+    },
+    {
+      "question_id": "39-06",
+      "episode_number": 39,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1990, a range of playing cards were released that contained an errant scribble through the letters \"T-E-R\" on the back design. Despite that, the squiggle and an out-of-date blue logo remain unchanged to this day. Why?",
+      "clues": [
+        "The cards are from Magic: The Gathering and carry a legacy Deckmaster logo.",
+        "The game requires every card to have the same back, so the original misprint and obsolete logo remained."
+      ],
+      "answer": "Tom: Yep. Every single Magic: The Gathering card for 33 years has had to have the exact same back on it. Absolutely right, Ruth. It doesn't matter that they've updated the logo for the game. In all the publicity, on all the box art, everything like that, they've updated the whole logo. But the backs still have to look like they did in 1990 with that misprinted squiggle on them."
+    },
+    {
+      "question_id": "39-07",
+      "episode_number": 39,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 1940, the British government's Ministry of Supply introduced a compulsory public initiative that drew a counter-protest from the British Records Association. What was the issue?",
+      "clues": [
+        "The wartime paper salvage scheme prompted people to discard documents for recycling.",
+        "The Records Association worried that irreplaceable records, including coroner and council accounts, would be destroyed."
+      ],
+      "answer": "Dani: That was exactly the problem. They started to worry that people would get a little bit too trigger-happy with throwing out their documents. And there were some reports around the place that people were throwing out coroner records. That councils had gotten rid of their accounting books. There was a bunch of things. So they ended up having to give out leaflets saying, \"Please, watch out before you throw it out.\""
+    },
+    {
+      "question_id": "38-01",
+      "episode_number": 38,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What did William Shakespeare do in 1582 that Adam Shulman did in 2012?",
+      "clues": [
+        "Both men are connected to a woman named Anne Hathaway.",
+        "The comparison concerns a shared biographical event."
+      ],
+      "answer": "Adam: Oh, oh oh oh ooh! Marry Anne Hathaway? Is Adam Shulman, Anne Hathaway's husband.\nTom: Yes, he is!"
+    },
+    {
+      "question_id": "38-02",
+      "episode_number": 38,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 2015, Peter Shankman bought a $5,000 return ticket from New Jersey to Tokyo. Soon after the 14-hour flight landed, he got back on the same plane and went straight back home, much relieved. He took only his laptop and phone on the trip. Why?",
+      "clues": [
+        "He wanted a long, uninterrupted block of time to work.",
+        "The flight kept him isolated from outside stimuli and other connections."
+      ],
+      "answer": "Tom: There are no outside stimuli. No other connections to the world. He is locked in a box with his laptop for 28 hours, and has spent a lot of money to do it. So you are absolutely right, Sam. This guy bought those flights\nSam: Wow.\nTom: So he could get his manuscript done before the deadline."
+    },
+    {
+      "question_id": "38-03",
+      "episode_number": 38,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 1683, why was it vital for scouts to walk through the cellars of Vienna with musical instruments and a bag of dried peas?",
+      "clues": [
+        "The peas were placed on drumheads so vibrations would move them.",
+        "The scouts were listening for enemy activity underground."
+      ],
+      "answer": "Sam: So basically peas were vibrating on the drum heads, and that was a warning of enemies tunneling in."
+    },
+    {
+      "question_id": "38-04",
+      "episode_number": 38,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "From 1947 until his death in 1969, many customers commissioned John Cura to infringe BBC copyright on an almost daily basis. Despite the legal issues, the BBC allowed him to go about his work. What special service did he provide?",
+      "clues": [
+        "Home video equipment was not widely available at the time.",
+        "His work preserved images of live broadcasts for people who had worked on them."
+      ],
+      "answer": "Tom: I'll give you that. It's close enough. It is the only record that people had, that they had worked on a show.\n\nSam: Mm.\n\nTom: That they had been the director, that they had done the lighting, that they had performed, or done the makeup. The only way that you could get a record of a live broadcast — because this is pre-videotape — there is no archive being made of this. So they took Tele-snaps. And there are shows that have been reconstructed from his Tele-snaps, from audio recordings that other people were doing. This is John Cura, who was commissioned to photograph his television screen."
+    },
+    {
+      "question_id": "38-05",
+      "episode_number": 38,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "The microstate of Molossia once used Albania's national anthem, but now uses one from the former Zaire. Its flag is the same as Sierra Leone's, flown upside-down. What is the identical reason behind both statements?",
+      "clues": [
+        "Both choices were shortcuts rather than statements about the countries represented.",
+        "Creating original national symbols would have taken extra resources."
+      ],
+      "answer": "Ben: That's the answer, okay? Who knows what could happen on this podcast? The national anthem was based on the tune of Albania, but after some complaints from Albanians, it was changed to the one which is used by the former Zaire. And then similarly, to save having to spend money designing and manufacturing their own flag, they took Sierra Leone's and just turned it upside down."
+    },
+    {
+      "question_id": "38-06",
+      "episode_number": 38,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1968, NASCAR driver and race team owner Smokey Yunick found a way of allowing his cars to refuel significantly less often. He did so without making any efficiency improvements, nor breaking the regulations on the maximum fuel tank size. How?",
+      "clues": [
+        "The loophole involved another part of the fuel system, not a larger tank.",
+        "The team altered the dimensions of the line carrying fuel to the engine."
+      ],
+      "answer": "Tom: There it is. Not just a super long hose, but a super wide hose. He managed to fit an extra five gallons, so 19 liters of fuel... in a super long, super wide hose. That was six feet of pipe, half an inch wide... originally. It became an 11 foot pipe that was two inches wide. So... it wasn't the fuel tank. It was just the pipe that got the fuel in there."
+    },
+    {
+      "question_id": "38-07",
+      "episode_number": 38,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 1881, British visual artist Edward Burne-Jones was hosting a garden party. Suddenly, he rushed into his house, grabbed a metal tube of brown paint, and buried it in his lawn. His work was never quite the same again. Why?",
+      "clues": [
+        "The brown pigment was made from ground-up Egyptian mummies.",
+        "He learned what the paint contained and decided it deserved a proper burial."
+      ],
+      "answer": "Adam: A long time ago, there was a pigment called mummy brown, which literally was ground-up Egyptian mummies. Which this dude, who was a visual artist, did not realize it was literally that. And when he found this out at his garden party, he insisted on giving his last tube of mummy brown a proper burial."
+    },
+    {
+      "question_id": "37-01",
+      "episode_number": 37,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "A budding author grabs something from a high supermarket shelf. And so, what literary character is born?",
+      "clues": [
+        "The character's author was Lee Child.",
+        "The naming anecdote involves a joke about reaching a supermarket's upper shelves."
+      ],
+      "answer": "Tom: It's not, and this is quite a famous book. It's now also been adapted a couple of times into various, I think, TV shows and movies. It is Jack Reacher.\nJeremy: (wheezes) Really?\nTom: Because he frequently had to reach up to the top shelf of the supermarket. And author Lee Child's wife said, \"If this writing gig doesn't work out, you could always be a reacher in a supermarket.\" And from there, he took the name Jack Reacher for the character."
+    },
+    {
+      "question_id": "37-02",
+      "episode_number": 37,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Why did Alec photocopy the back of his extension cord?",
+      "clues": [
+        "The item was a wall-mounted power strip.",
+        "The paper copy could act as a guide for placing the mounting screws."
+      ],
+      "answer": "Tom: Yes, you're absolutely right. The photocopy of the power strip was to use as a template for hanging on the wall."
+    },
+    {
+      "question_id": "37-03",
+      "episode_number": 37,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "US college basketball players are only permitted to use a limited range of numbers on their jerseys, namely: 0, 00, 1 to 5, 10 to 15, 20 to 25, 30 to 35, 40 to 45, and 50 to 55. Why?",
+      "clues": [
+        "Officials use hand signals to communicate a player's jersey number.",
+        "The rule keeps each digit within a range that can be clearly shown on one hand."
+      ],
+      "answer": "Jeremy: Yeah, so the primary goal there is just to communicate clearly, when the refs want to indicate a certain player number. If you're holding up a two and a five, per se, you know for sure that that's number 25, and not number seven, or some other number that would be above five."
+    },
+    {
+      "question_id": "37-04",
+      "episode_number": 37,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Colorado's Department of Transportation sometimes closes I-70 eastbound at Floyd Hill for about 45 minutes of the morning rush hour, even if weather conditions are excellent. Why?",
+      "clues": [
+        "The closure is seasonal and is not caused by weather or construction.",
+        "On clear winter mornings, the road's slope directs the rising sun into drivers' eyes."
+      ],
+      "answer": "Tom: Eastbound in the winter months on a hill. So even if the conditions are fine, actually moreso if the conditions are fine, 'cause the sun is gonna be clear in the sky, the sun reflects exactly off the wrong angle of the hill you are going up, and you are staring directly into the sun.\nSo there's just this section of I-70 where Colorado Department of Transportation judges it too unsafe, closes the entire interstate eastbound, because people keep getting dazzled and crashing."
+    },
+    {
+      "question_id": "37-05",
+      "episode_number": 37,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "How did an old quarry in Swindon, England provide evidence towards the theory that ancient Romans drove their carts and chariots on the left side of the road?",
+      "clues": [
+        "Carts entered the quarry empty and left carrying heavy loads.",
+        "The deeper ruts showed which side of the road carried departing traffic."
+      ],
+      "answer": "Inés: I mean, I liked all the answers. I feel like, you know, Estefannie's, I do think those grooves would probably be deeper if they were using horses. And I'm pretty sure there would be debris. But I don't know if that would be cleared each time more carts go through. But indeed the grooves are deeper as they're leaving the cargo. So they could ascertain which side was left, and which side was kind of— which side was going in, which side was going out, and they were going on the left. And so if you want the full answer with all the facts... Carts would enter the quarry empty, and they would leave heavily laden. In a 1998 archaeological excavation at Blunsdon Ridge, near Swindon, it could be determined which way the cart traffic entered and exited the site. The deeper grooves on one side of the road indicate that the direction of the carts leaving with the heavy load, meaning that the drive on the left rule was in place."
+    },
+    {
+      "question_id": "37-06",
+      "episode_number": 37,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "The 'Uhrturm' is a large 13th century clock in Graz, Austria. To visitors, it rarely appears to show the correct time. Yet, locals still tell the exact time from it without issues, thanks to an addition in 1712. How?",
+      "clues": [
+        "The 1712 addition was a minute hand, added to a clock that had previously shown hours.",
+        "The new hand was shorter, so locals learned to mentally reverse which hand indicated which unit."
+      ],
+      "answer": "Tom: So they had a perfectly functional clock that went 'round, sweeping every 12 hours. And then this new invention of the minutes hand came along. And they thought, oh, we'll just add a little short one, because the minutes are less important. So for most people who look at the clock go, \"Oh, that's completely wrong.\" And the locals know to mentally swap the hands around to tell the time."
+    },
+    {
+      "question_id": "37-07",
+      "episode_number": 37,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 1840, the Treaty of Waitangi was signed in New Zealand between the native Māori and the British settlers. Since Māori was an oral language at the time, how did the Māori chiefs personally sign the treaty other than with an 'X'?",
+      "clues": [
+        "The signature was a written mark, but not ordinary words or letters.",
+        "It represented a distinctive feature unique to each chief."
+      ],
+      "answer": "Estefannie: The right answer is by drawing their facial tattoos. So that's how it's so unique to them because they're the only one... Yeah, they're the one with the tattoo on their face. And then if they draw it, then people know, \"Oh, that's the person with the tattoo.\" So that's how it's unique to them. Yep, yep."
+    },
+    {
+      "question_id": "36-01",
+      "episode_number": 36,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why do some people celebrate their birthday on the 25th of June, even though that's nowhere near their real birthday?",
+      "clues": [
+        "June 25 is six months after December 25.",
+        "The alternative date provides a summer celebration for someone whose birthday falls at Christmas."
+      ],
+      "answer": "Tom: Yep, 25th of June is six months away from the 25th of December. So, quite a few people hold their birthday six months later."
+    },
+    {
+      "question_id": "36-02",
+      "episode_number": 36,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In recent years, various medium-sized roundabouts in rural Scotland have been flattened on one half. However, mini-roundabouts and large gyratories are untouched. Why?",
+      "clues": [
+        "The changes make room for unusually long and wide loads on particular routes.",
+        "Small roundabouts can be driven over, while large gyratories offer enough turning space."
+      ],
+      "answer": "Tom: It's blades for wind turbines. You're absolutely right, Annie. They are so big, so massive, and the trucks that carry them cannot get 'round certain turning radiuses. So the little roundabouts, they drive straight over or flatten entirely. The massive gyratories, they can just drive 'round. But medium-sized roundabouts, they have to flatten half of it and drive 'round that way."
+    },
+    {
+      "question_id": "36-03",
+      "episode_number": 36,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "After the King of France – Louis X – died on the 5th of June 1316, France had no king. His rightful heir – John I – eventually became king on the 15th of November. There were no legal disputes or pretenders to the throne. What caused the delay?",
+      "clues": [
+        "The heir was not yet born when Louis X died.",
+        "The succession was waiting on a pregnancy rather than a legal challenge."
+      ],
+      "answer": "Jenny: Exactly, nice one. Yeah, so... he died quite suddenly, Louis X, and... Yeah, his wife was pregnant when he died. And they were waiting... for the baby to be born. They were waiting for the king to be born."
+    },
+    {
+      "question_id": "36-04",
+      "episode_number": 36,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Why did Trevor put up a large billboard in Boston that read, \"This is Boston\"?",
+      "clues": [
+        "Trevor Rainbolt streams a game in which players identify locations from images.",
+        "The sign was placed in hopes that it might appear in a stream as a recognizable landmark."
+      ],
+      "answer": "Tom: I mean, I cannot believe we asked a question to our Depths of Wikipedia person about someone you've written an article about. Thank you so much. I will— I mean— It feels almost unnecessary for me to give the wrap-up now, but... Yes, Trevor Rainbolt is a Geoguessr player, and he put up the billboard so that hopefully one day, it shows up in someone's stream."
+    },
+    {
+      "question_id": "36-05",
+      "episode_number": 36,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Around 250,000 Americans will get married this year, partly because Jonathan Badeen forgot to turn on his bathroom fan. How?",
+      "clues": [
+        "Steam on a bathroom mirror inspired a gesture used in a dating app.",
+        "A substantial number of couples meet through the app associated with that gesture."
+      ],
+      "answer": "Geoff: Yeah, Badeen was the co-founder of Tinder, and when stepping out the shower one day, he swiped his mirror to clean it, and that gave him the idea of having the swipe right to match with a person on the app. There we go."
+    },
+    {
+      "question_id": "36-06",
+      "episode_number": 36,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1892, the American football team of Gallaudet University hit a snag when they played a team with the same student profile as theirs. Their solution was copied by other teams who did not need it. What was the problem and the solution?",
+      "clues": [
+        "Both teams were made up of deaf students who communicated in sign language.",
+        "They needed to keep their signed play-calling from the opposing team."
+      ],
+      "answer": "Tom: You've basically got all the points. So yes, Jenny, they're a deaf team who met another deaf team. And so they didn't want the opposing team to read their sign language as they performed it. So I think you're close enough, and y'all don't know enough about American football to identify the specific things, so... They invented the huddle. They all got together in a closed group, backs to everyone else, signed their plays like that. And every other team went, \"Oh, that's a good idea. We should do that before plays.\" So, they were the team—\nAnnie: No one huddled?\nTom: No one huddled back in 1892. The idea that there was gonna be that moment before the play when they figure out their strategy like that, that was Gallaudet University, 1892."
+    },
+    {
+      "question_id": "36-07",
+      "episode_number": 36,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "After the writer John Leavitt added smashed avocado to his bacon, lettuce, tomato sandwich, what small protein item did he add next?",
+      "clues": [
+        "The avocado ingredient is also known by the name of a dip.",
+        "The sandwich name expands the LGBT acronym by one more letter."
+      ],
+      "answer": "Annie: Yes, in 2017, Leavitt tweeted that he had made an LGBT sandwich by taking a standard BLT and adding guacamole. And he later expanded on the idea by adding a quail's egg to make an LGBTQ."
+    },
+    {
+      "question_id": "35-01",
+      "episode_number": 35,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What eventually contains 178 feet, 81 heads, 46 wings, and eight udders?",
+      "clues": [
+        "The eight udders suggest that some of the counted characters are cows.",
+        "The quantities are cumulative totals from a familiar Christmas song."
+      ],
+      "answer": "Tom: Yes, the song The Twelve Days of Christmas eventually contains 178 feet, 81 heads, 46 wings, and eight udders."
+    },
+    {
+      "question_id": "35-02",
+      "episode_number": 35,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 2023, the UK is providing some households with a £900 payment to help with the cost of living. It will arrive as three payments of £301, £300, and £299, respectively. Why?",
+      "clues": [
+        "The varying amounts help recipients and administrators tell installments apart.",
+        "The sequence makes it easier to identify a missed payment on a bank statement."
+      ],
+      "answer": "Tom: You're absolutely right. If someone complains they have missed a payment, and their last payment was £301, it's easy to tell there are two more to go. If you give them out as £300, £300, £300, it's a lot trickier for people at home and for anyone checking up to go at the bank statement and see which payment is which."
+    },
+    {
+      "question_id": "35-03",
+      "episode_number": 35,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Each summer, people flock to a Californian tourist attraction to have their photo taken next to two numbers. In 2021, a coveted pair of numbers was 57 and 135. What's happening?",
+      "clues": [
+        "The numbers show a temperature in two different scales.",
+        "The location is known for extreme heat."
+      ],
+      "answer": "Emily: So, yeah, basically the answer is they're heat tourists, and they're looking to take a selfie with the Death Valley thermometer sign, showing the peak temperatures in the heat waves."
+    },
+    {
+      "question_id": "35-04",
+      "episode_number": 35,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Anna is a performer. Every few days, she needs to do something with a couple of lengths of dental floss. Why does she do this, and what's her job?",
+      "clues": [
+        "The floss is used on performance equipment rather than on teeth.",
+        "The shoes involved experience considerable strain and are replaced frequently."
+      ],
+      "answer": "Tom: Weirdly, Wren is the one who got that one right. Yeah, pointe shoes take so much strain. And I know people are gonna complain that I'm using the English pronunciation there. I'm not gonna try and drop one French word in, but pointe shoes take so much strain and wear out so quickly that professional ballet dancers replace them every few days. And every single time you'll need to sew new stuff in there. So yes, there are ballet dancers who use dental floss to sew up their pointe shoes."
+    },
+    {
+      "question_id": "35-05",
+      "episode_number": 35,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 1854, a man was on a raised platform in front of a crowd. He ordered an axeman to cut the only rope holding him up. Not only did he survive, but he became a leading figure in his industry. Which industry is that?",
+      "clues": [
+        "The demonstration proved that a safety mechanism could stop a platform from falling.",
+        "The device is now used to carry passengers vertically in buildings."
+      ],
+      "answer": "Wren: Yeah, no, that's exactly it. It was at the World's Fair. And he was making a point that his elevator that he had designed here could carry people. They would be safe for people, 'cause up until this point, elevators had only really been used for cargo. They were too risky for people. And so he was like, \"No, no, no, we can make these things safe.\""
+    },
+    {
+      "question_id": "35-06",
+      "episode_number": 35,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In the 1960s, '70s, and '80s, there were dozens of hugely expensive, state-of-the-art US satellites that ceased operation after no more than a few weeks in orbit. Even though they were still fully controllable and spaceworthy at the time, they quickly became useless junk. Why?",
+      "clues": [
+        "These reconnaissance satellites recorded images on physical film.",
+        "Once the film was used up, the satellites could not be replenished in orbit."
+      ],
+      "answer": "Tom: They dropped the film canisters by parachute. So they de-orbited them by putting a heat shield and a parachute on them, and sent them down when they were over friendly territory. And eventually, yeah, the satellite would run out of film. So, there's nothing else they can do except instruct it to burn up. They can't send a new roll of film up there without sending up a new satellite anyway, so... they just instruct it to burn up."
+    },
+    {
+      "question_id": "35-07",
+      "episode_number": 35,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "Many of the oldest houses on the small Greek island of Ikaria have no chimneys and low ceilings. Many of them are also built under rocks. Why is this?",
+      "clues": [
+        "The houses were designed to be difficult to notice from the sea.",
+        "A chimney could reveal their position by sending smoke into view."
+      ],
+      "answer": "Kip: So these houses were glad in stones or slabs and nestled into the landscape so that they looked as much as possible like large rocks. Also, a low ceiling meant the house wouldn't stick out like a sore thumb when seen from the sea. The houses also had no chimneys, so that their location wasn't given away by smoke trails."
+    },
+    {
+      "question_id": "35-08",
+      "episode_number": 35,
+      "question_number": 8,
+      "segment_type": "bonus",
+      "question": "Why are places where you can buy books, pens, and paper called stationery shops?",
+      "clues": [
+        "The term traces back to a medieval Latin word for a trader with a permanent place of business.",
+        "Books were heavy compared with the goods carried by many traveling sellers."
+      ],
+      "answer": "Tom: Potatoes are still heavy, but you've still gotta pull 'em in from the farm anyway. The trader's gotta go 'round with them. A stationer, someone who sold books or papers or something like that, would be much more likely to stay in one place and not have to lug their stuff around. So they became known as stationery shops."
+    },
+    {
+      "question_id": "34-01",
+      "episode_number": 34,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "According to scientists at a Dresden university, what type of wave travels at 12 metres per second, regardless of altitude?",
+      "clues": [
+        "It is not a physical wave traveling through the atmosphere.",
+        "People create it together in a stadium."
+      ],
+      "answer": "Tom: It is the crowd wave from stadiums. No matter the altitude, the details, anything like that, it is normally about 12 metres per second, wherever you go."
+    },
+    {
+      "question_id": "34-02",
+      "episode_number": 34,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "At the 1912 Olympic Games, the final of the Men's Greco-Roman Wrestling 'Middleweight B' event resulted in no gold medal being awarded. What happened?",
+      "clues": [
+        "The match lasted nine hours and ended without a victor.",
+        "The rules required a winner for a gold medal, but permitted two silver medalists."
+      ],
+      "answer": "Tom: I have a quote here directly from the Olympic official at the time. \"They, Ahlgren and Bohling, proved to be such masters of technique and possessed such abnormal bodily strength that after the contest had been carried on for no less than nine hours, and after the fruitless application of the special regulations made for such cases, the match had to be declared a draw.\" So they had contingency plans. And they were just, nope, we cannot separate these people. Possibly literally. So we are declaring it to draw and giving them both silver medals."
+    },
+    {
+      "question_id": "34-03",
+      "episode_number": 34,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Between 1960 and 1975, the number of 'D' and 'F' grades awarded at US colleges and universities halved. During the same period, 'A' grades doubled in number, then dropped back somewhat. How did researchers explain this?",
+      "clues": [
+        "The period overlapped with the Vietnam War and the U.S. draft.",
+        "Students who failed out of college could lose their protection from conscription."
+      ],
+      "answer": "Melissa: Yeah, so teachers didn't want their students to leave to go get drafted in the war. So they inflated their grades so they would stay in school, and not flunk out and get drafted to go to war."
+    },
+    {
+      "question_id": "34-04",
+      "episode_number": 34,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "The famously wide pavements of the North and South Parades in Bath, England also explain why the pipe organ in St Paul's Cathedral didn't sound as good in the mid-19th century. How?",
+      "clues": [
+        "The sidewalks were widened to accommodate a fashionable clothing style that took up considerable room.",
+        "That same clothing absorbed sound inside the cathedral."
+      ],
+      "answer": "Tom: Yes, the wide pavements of Bath and the deadened church organ in the mid-19th century were both caused by crinoline dresses."
+    },
+    {
+      "question_id": "34-05",
+      "episode_number": 34,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "There is a building in North Bend, Washington state that is frequented by locals and tourists. There is one doorknob on the outside of the entrance door, but seven doorknobs on the inside. Why?",
+      "clues": [
+        "Only one of the seven interior knobs was functional.",
+        "The door was intended to test a patron before they left a pub."
+      ],
+      "answer": "Taha: Yeah. So you've basically got it. In that it was to check how drunk people were before they leave the bar. So yes, this is a pub called Mount Si, which opened a hundred years ago, which used a sobriety test. Which basically was if someone spends too long trying to use the wrong handle, then it was a warning sign that they might have drunk too much. So I guess it was more of a public health issue a hundred years ago, rather than drinking and driving."
+    },
+    {
+      "question_id": "34-06",
+      "episode_number": 34,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Sometimes people wistfully say, \"If only there were 25 hours in the day...\" However, there is somewhere that you can genuinely enjoy five consecutive days of 25 hours each. Where?",
+      "clues": [
+        "The extra hours come from moving west through successive time zones.",
+        "A passenger crossing the Atlantic can gain one hour on five consecutive nights."
+      ],
+      "answer": "Tom: Yes, this is the Queen Mary II. It goes from Southampton to New York, and it is a seven-night cruise. But for five nights in a row, they give you one extra hour in bed. They shift the time zone, so you're already adjusted when you get to New York."
+    },
+    {
+      "question_id": "34-07",
+      "episode_number": 34,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In the year 208, military strategist Zhuge Liang was ordered to prepare 100,000 arrows for battle. He was able to do it within three days, despite a lack of suitable materials. Instead, he used large amounts of straw, drums, and some fortunately foggy weather. How?",
+      "clues": [
+        "Straw was shaped into decoys and placed on boats.",
+        "The noise and fog helped lure the enemy into firing arrows that could be collected."
+      ],
+      "answer": "Sabrina: He made human-like figures out of the straw and put them on 20 different boats. They sailed close to their enemy and feigned an attack, shouting and banging on the drums. So it was used for sound. And the enemy fired through the fog towards the ships, and their arrows lodged in the strawmen while the sailors were just hiding in the boat. So then guess what? They got the arrows."
+    },
+    {
+      "question_id": "33-01",
+      "episode_number": 33,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Sapphire gemstones occur in a variety of colours, apart from one that can't be bought. What is it?",
+      "clues": [
+        "A red variety of a related gemstone is sold under a different name.",
+        "The distinction predates modern mineral analysis."
+      ],
+      "answer": "Tom: Red sapphires are rubies, because they were discovered before chemical analysis figured out that they are actually just the same mineral."
+    },
+    {
+      "question_id": "33-02",
+      "episode_number": 33,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "The Lovell Telescope at Jodrell Bank in Cheshire, England has to do something for a reason that the Parkes Radio Telescope in New South Wales, Australia does not. What is it?",
+      "clues": [
+        "One telescope faces a colder climate than the other.",
+        "The difference comes from occasional snowfall on a steerable dish.",
+        "Its maintenance maneuver lets accumulated snow melt and leave the bowl."
+      ],
+      "answer": "Tom: Once or twice a year... the Lovell Telescope has to tip out the snow from its side. They go vertical, they point it vaguely in the direction of the sun, but not too close so it doesn't fry any instruments, and they let the snow melt away and out of the bowl, which Parkes, in the middle of the heat of Australia, doesn't have to do."
+    },
+    {
+      "question_id": "33-03",
+      "episode_number": 33,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In which sport do you have to colour-code your equipment for the benefit of your opponent?",
+      "clues": [
+        "The two faces of a paddle can impart different spin or speed.",
+        "The opponent must be able to tell which side will strike the ball.",
+        "The rules historically required black on one face and red on the other."
+      ],
+      "answer": "Amelie: The regulations of the International Table Tennis Federation allow players to have different surfaces on either side of the bat. Each surface would impart a different spin or speed on the ball. The player can flip the bat during play to vary their returns. However, the two sides must be colour-coded so that the opponent can anticipate the type of shot coming towards them. One side must be black, and until 2021, the other side had to be red. However, blue, green, purple, and pink are now allowed as the other colour."
+    },
+    {
+      "question_id": "33-04",
+      "episode_number": 33,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "At Saudi Arabia's popular King Abdulaziz Camel Festival, camel owners competed for a slice of 66 million dollars in prize money. However, in 2021, sixteen camels had to be ejected from the festival for a problem that has affected the festival in recent years. What?",
+      "clues": [
+        "The event includes a beauty contest judged against desired physical traits.",
+        "Some competitors were cosmetically altered to better match the ideal.",
+        "One prohibited enhancement involved a cosmetic injection."
+      ],
+      "answer": "Tom: The Camel Festival had sixteen camels disqualified, because they had been given Botox."
+    },
+    {
+      "question_id": "33-05",
+      "episode_number": 33,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 2005, an establishment in Boise, Idaho managed to stay open by selling a basic pencil and sketch pad for $15. However, a certain demographic was still very happy to pay for it. Why?",
+      "clues": [
+        "A public-nudity law included an exception for certain artistic activities.",
+        "Customers bought drawing supplies to frame their visit as a life-drawing class.",
+        "The exception provided cover for an otherwise threatened venue."
+      ],
+      "answer": "Bill: So, yes. Because of a law banning total nudity in public, a strip club in Boise, Idaho, got around the law by selling pencils and sketchpads for nude life art to bypass that ban."
+    },
+    {
+      "question_id": "33-06",
+      "episode_number": 33,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 2009, Stansted Airport in London had to repaint something overnight due to forces beyond its control. It will be 56 years before it'll have to do that again. What was it, and why had it changed?",
+      "clues": [
+        "Runway identifiers are derived from compass headings.",
+        "Magnetic north drifts over time, changing the relevant bearing.",
+        "The painted number no longer matched the runway's direction."
+      ],
+      "answer": "Tom: Yep, you've got it. So, runway numbers are based on the compass bearings that they're on. So, if it's a bearing of 234, they'll round it to 230 and then drop the zero. So that would be 23. And then occasionally, the magnetic north pole will move enough that the airport has to go out, scrub off the old runway number, and paint in 22 or 24 or something like that, because it doesn't match up anymore."
+    },
+    {
+      "question_id": "33-07",
+      "episode_number": 33,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A crook, or a criminal, hangs around the entrance to an apartment block and observes one of the residents going inside. However, when he sees the electronic 'number pad' that secures the front door, he realises he's wasted his time. Why?",
+      "clues": [
+        "The intruder was watching hand movements to infer the code.",
+        "The screen-based keypad changes where the digits appear.",
+        "The observed hand movements therefore do not reveal a stable sequence."
+      ],
+      "answer": "Dani: Well done. This thief realised he had wasted his time, because the keypad randomises the number positions each time you look at it."
+    },
+    {
+      "question_id": "32-01",
+      "episode_number": 32,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "At 23 feet, 11 and three quarter inches, the tallest actor on IMDb is Keiko. What film provided their breakout role?",
+      "clues": [
+        "The clue measures a marine animal by length rather than height.",
+        "The animal became famous through a film about a boy and a whale."
+      ],
+      "answer": "Tom: It's the whale from Free Willy, hence breakout role. You are exactly right."
+    },
+    {
+      "question_id": "32-02",
+      "episode_number": 32,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1993, how did Suggs from the band Madness putt a golf ball that traveled 1,300 yards before reaching its target?",
+      "clues": [
+        "The feat took place aboard an aircraft rather than on a golf course.",
+        "The aircraft's forward speed contributed to the recorded distance.",
+        "The stunt used a famous supersonic passenger jet."
+      ],
+      "answer": "Tom: It was a charity publicity stunt. It was the world record longest golf putt, because in the time it took the ball to go down the aisle... Concorde was going twice the speed of sound, so that technically went 1,300 yards."
+    },
+    {
+      "question_id": "32-03",
+      "episode_number": 32,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "An eighth grader loved baking, but kept mixing up his set of measuring cups, even though they were labeled. So he came up with a more visual alternative design that made such mistakes far less likely. What was it?",
+      "clues": [
+        "The cups represented fractions through their silhouettes.",
+        "Each cup's shape visually corresponded to its capacity.",
+        "The design used quarter-circle increments."
+      ],
+      "answer": "Xyla: (giggles) Yeah, so he designed these four measuring cups at the same heights that were shaped like a quarter of a circle, a semicircle, three quarters of a circle, and a whole circle. So if the recipe called for a half cup of sugar, he would pick the half circle shaped cup. And I believe he 3D printed them."
+    },
+    {
+      "question_id": "32-04",
+      "episode_number": 32,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "As German forces rolled into Paris in June 1940, the French resistance sabotaged many important military assets. In particular, five sets of cables were cut to slow down Hitler's rise, perhaps literally. What were they, and how did they create difficulties for the invaders?",
+      "clues": [
+        "The landmark was a tall Parisian structure.",
+        "The cables belonged to a way of moving people upward.",
+        "The sabotage made it harder for occupying forces to reach the top quickly and stage propaganda."
+      ],
+      "answer": "Tom: So yes, June 1940, the sets of cables that the French resistance cut were the lifts in the Eiffel Tower."
+    },
+    {
+      "question_id": "32-05",
+      "episode_number": 32,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 2016, a new mini-golf course opened on Boscombe Pier in Bournemouth, England. At the end of the course, the player's ball would roll into a hole never to be seen again, but nobody seems to mind. Why?",
+      "clues": [
+        "The ball went into the sea from a pier.",
+        "The balls were made from an edible, biodegradable material.",
+        "Their disappearance supported the course's environmental claim."
+      ],
+      "answer": "Becky: Yes, it's made of fish food."
+    },
+    {
+      "question_id": "32-06",
+      "episode_number": 32,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "A Scottish law from 1432 addresses the legal consequences of butchering an animal that one did not personally own. It also describes the evidence necessary for conviction. This gave rise to which common saying?",
+      "clues": [
+        "The expression originated in a Scottish statute.",
+        "The required proof concerned visible evidence on an offender's hands.",
+        "The phrase later became a common metaphor for being caught committing an offense."
+      ],
+      "answer": "Tom: Yep, the Scottish law from 1432 is the origin of the phrase 'caught red-handed'."
+    },
+    {
+      "question_id": "32-07",
+      "episode_number": 32,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "Knowing he'll be on his own for a few days, a young man prints out a photo of his living room and puts it on the wall. What does he then move, and why?",
+      "clues": [
+        "His father would use a home camera to check on him.",
+        "The printed room image acted as a decoy for the camera.",
+        "He repositioned the device so it faced the picture."
+      ],
+      "answer": "Jordan: That's it. The answer is that the webcam was overlooking the living room. So because he knew that his dad would use the house webcam to check in on his son, this young man printed out a photo of the living room, put it on a wall, and then moved the webcam, so that it was looking at it."
+    },
+    {
+      "question_id": "31-01",
+      "episode_number": 31,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In chess, what is white's first move in the 'Ammonia opening'?",
+      "clues": [
+        "The answer is a chess move written in algebraic notation.",
+        "The notation also forms the chemical formula of a familiar compound."
+      ],
+      "answer": "Tom: It is knight to H3, which gives you NH3 in chess notation."
+    },
+    {
+      "question_id": "31-02",
+      "episode_number": 31,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Why did the University of Liverpool's library have to tweet a warning, featuring a photo of a plastic-wrapped slice of cheese?",
+      "clues": [
+        "A student used the wrapped slice in a library book.",
+        "It had been left behind as an improvised bookmark."
+      ],
+      "answer": "Tom: So yeah, question one is meant to take a little while, but all three of you just got that immediately! The University of Liverpool tweeted a photo of a plastic-wrapped slice of cheese with the text, \"This is not a bookmark.\""
+    },
+    {
+      "question_id": "31-03",
+      "episode_number": 31,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "A woman was taken to a London hospital on Wednesday, 30th of July in 2008, with the symptoms of a heart attack. Had this exact situation happened a week later, she would have been 6% less likely to survive. Why?",
+      "clues": [
+        "The date coincided with an annual hospital staffing changeover.",
+        "New medical graduates begin a UK training year at that time.",
+        "The risk applied broadly to emergency patients, not just this condition."
+      ],
+      "answer": "Sarah: That is exactly right, yes. A new, less experienced cohort of trainee doctors start treating patients in London in August. So, UK medical graduates start 'Foundation Year 1' on the first Wednesday in August. These new doctors are associated with an increased risk to patients. So it wasn't specific to the heart attack. It was actually just applicable across the board. Emergency patients admitted on the first Wednesday of August had a 6% higher mortality rate than those admitted on the previous Wednesday. So in 2009, the British Medical Journal reported that a shadowing scheme was being piloted to reduce this effect. So a similar effect is actually seen in the USA in July, but only in teaching hospitals."
+    },
+    {
+      "question_id": "31-04",
+      "episode_number": 31,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In Estonia, there is a circumstance where the law says you must not wear a seatbelt, and you can't drive between 25 and 40 kilometres an hour. What is that circumstance?",
+      "clues": [
+        "The setting is a road across frozen water, where an easy exit from the car matters.",
+        "A certain speed range can set up vibrations in the ice.",
+        "The resulting resonance can damage the road beneath the vehicle."
+      ],
+      "answer": "Tom: So yes, in Estonia, if you're driving on an ice road, you must keep your seatbelt unbuckled, and you cannot drive between 25 and 40 kilometres an hour. 'Cause it sets up resonances that can damage the ice."
+    },
+    {
+      "question_id": "31-05",
+      "episode_number": 31,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Hugh Troy caused a crowd to be fascinated when, in 1935, he put a velvet lined display case on a table. Why did it contain a lump of corned beef in the shape of a human body part?",
+      "clues": [
+        "The display was a prank rather than a genuine historical relic.",
+        "The meat imitation represented a famous artist's most notorious bodily injury.",
+        "It was presented alongside that artist's work at a museum."
+      ],
+      "answer": "Nicholas: Yeah. So he basically, he got some— Troy used beef to make a human ear, and then he put it in the display case, and put it into the Museum of Modern Art, where van Gogh's works were being displayed for the first time. And he put a little label on it that said, \"This is the ear which Vincent van Gogh cut off and sent to his mistress, a French prostitute, December 24th, 1888.\""
+    },
+    {
+      "question_id": "31-06",
+      "episode_number": 31,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1825, a painter in Washington DC received a letter saying that his wife was gravely ill. He travelled back home to Connecticut, only to find that his wife had not only died, but was already buried. He resolved to change career and do what?",
+      "clues": [
+        "The delayed message prompted him to improve long-distance communication.",
+        "He later demonstrated an early electrical communication system.",
+        "His new work became associated with a code named after him."
+      ],
+      "answer": "Tom: Yes, he was an artist working on a portrait of French aristocrat Lafayette. He received the letter, which had been sent by horse messengers. And stricken with grief, he resolved to dedicate his life to improving the speed of communication. And he ended up doing that by demonstrating the telegraph machine in 1838, 13 years later."
+    },
+    {
+      "question_id": "31-07",
+      "episode_number": 31,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "As a protest, the Colombian soccer team Atlético Junior decided to put only half of their club badge on their shirts. All the other leading Colombian teams followed suit. Why?",
+      "clues": [
+        "The issue concerned the women's league and low attendance.",
+        "The split badge symbolized incomplete support for the club.",
+        "The protest aimed to shame supporters into attending women's matches."
+      ],
+      "answer": "Brian: Yeah, so in 2019, the women's soccer league was about to be cancelled due to low attendances. So to shame the fans, they decided to cut the badge in half. So they were saying that you're not really a fan of this club unless you go see the women's team. So it's like you're only a half fan of this club if you're not supporting the women's team."
+    },
+    {
+      "question_id": "30-01",
+      "episode_number": 30,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "If you heard \"Burn one with wax, drag it through the garden, and take it for a walk,\" where are you most likely to be?",
+      "clues": [
+        "The phrase is a string of coded food-order instructions.",
+        "The language was used by staff in busy American diners.",
+        "Each part names an ingredient or a takeaway request."
+      ],
+      "answer": "Tom: You would be in a diner. This is American diner slang from the 1920s to 1970s, which... So orders could be yelled over a busy room. \"Burn one\" will be put a burger on the grill. \"With wax\" is with cheese. \"Drag it through the garden\" means add salad, and \"take it for a walk\" is takeaway or to-go. That is diner slang from the 1920s to '70s."
+    },
+    {
+      "question_id": "30-02",
+      "episode_number": 30,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "An audience has arrived to listen to a musical performance. The entire orchestra starts to tune up, and the audience laughs. Why?",
+      "clues": [
+        "The audience knew they were attending a performance built from silence.",
+        "The ordinary tuning happened just before that silent piece began."
+      ],
+      "answer": "Tom: So it is a reasonably famous piece amongst music nerds, I think possibly in the UK, but I'm not surprised that you all blanked on the name. So I'm gonna give that to all you collectively. Yes, the orchestra tuneup gets a laugh because the piece itself is entirely silent."
+    },
+    {
+      "question_id": "30-03",
+      "episode_number": 30,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "To prevent hitting his head, Tom put a few UK one pound coins in his shoes. Why?",
+      "clues": [
+        "The person was performing a stunt while suspended in a film set.",
+        "The coins affected balance rather than cushioning an impact.",
+        "The scene came from the first Mission: Impossible film."
+      ],
+      "answer": "Mark: Yep, that is correct. Tom Cruise was using the coins to balance himself in the famous CIA scene in the original Mission: Impossible."
+    },
+    {
+      "question_id": "30-04",
+      "episode_number": 30,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In the days before digital cameras, a photographer would write something down on a piece of paper and take a photo of it. He'd then send the film off for processing. What was the clever trick?",
+      "clues": [
+        "The note was photographed as the final frame on the roll.",
+        "It protected against a lab losing the accompanying paperwork.",
+        "The photographed information let the finished prints be returned to their owner."
+      ],
+      "answer": "Tom: Yeah, Virginia, you got the last bit there. The clever trick is taking a photo of your name and address as the last picture. So if all else fails, the developer will still send your prints back to you."
+    },
+    {
+      "question_id": "30-05",
+      "episode_number": 30,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "An advert consists of a very large word search. The letters are all in blue, except for one answer – the name JAMES – which is orange. What is the advert's message?",
+      "clues": [
+        "The advert raised public awareness rather than selling a product.",
+        "Blue represented the surrounding water while the orange name stood out.",
+        "The message promoted visibility at sea."
+      ],
+      "answer": "Jabrils: So the advert reads: \"There are 20 names in this word search, but you only saw one. Wear a life jacket.\""
+    },
+    {
+      "question_id": "30-06",
+      "episode_number": 30,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In the 1966 Le Mans 24 hour race, the car that crossed the finish line second was judged to be the winner, even though the driver ahead of them wasn't disqualified or sanctioned. Why?",
+      "clues": [
+        "The cars were tied on lap count when time expired.",
+        "The tie-breaker was total distance covered.",
+        "The eventual winner had started farther back, so completed slightly more distance."
+      ],
+      "answer": "Tom: And the sportsmanship part is literally, if you've seen the movie, the guy in front slows down, so it is a close race so they can all try and get... I think it's Ford that won that race. I think they tried to get a 1, 2, 3 finish by kind of everyone working together. But yes, the winner was the second across the line because they had the same number of laps, but he'd started further back."
+    },
+    {
+      "question_id": "30-07",
+      "episode_number": 30,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "As a protest against their parents, a young adult put up a mural of over 300 flags. Greenland, Albania and Hong Kong were in the top section, while Somalia, Kosovo, and Greece were near the bottom. What were they banned from doing?",
+      "clues": [
+        "The colors of different national flags were arranged in bands.",
+        "Viewed together, the display formed a symbol the young person was not allowed to put up.",
+        "The protest used many separate flags as a workaround."
+      ],
+      "answer": "Virginia: So... Their parents did not allow them to put up a gay pride flag in their room. In protest, they were – this is my own edition here – extremely clever and arranged the flags in six approximate bands of colors that from the other side of the room, it resembled a huge rainbow flag altogether. The Reddit user sharing that eventually left home and took all the flags with them. It's a beautiful picture."
+    },
+    {
+      "question_id": "29-01",
+      "episode_number": 29,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In the Afrikaans language, what is known as a 'papier vampir'?",
+      "clues": [
+        "The phrase describes an everyday object by combining a word for paper with a blood-drinking creature.",
+        "It fastens sheets by driving two small metal points through them."
+      ],
+      "answer": "Tom: It's a stapler, yeah."
+    },
+    {
+      "question_id": "29-02",
+      "episode_number": 29,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Every year until she died, the American comedian Steve Harvey sent a television to his sixth grade teacher for Christmas. Why?",
+      "clues": [
+        "The gift was a long-running response to something the teacher said about his future.",
+        "The remark concerned whether he would appear on television."
+      ],
+      "answer": "Tom: Yep. The teacher said to him in sixth grade, \"You will never make it on television.\" And thus his... adult revenge for this is to send a television to her every year."
+    },
+    {
+      "question_id": "29-03",
+      "episode_number": 29,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Roughly 90% of the population of the US is right-handed. However, relatedly, there is one road where the majority of residents is left-handed. What is it?",
+      "clues": [
+        "The residents are fictional characters on a familiar children's television set.",
+        "The puppeteers generally operate the characters with their dominant hand, and the image reverses that orientation."
+      ],
+      "answer": "Wren: The reasoning is that most puppeteers, they tend to operate the puppets with their dominant hand, and 90% of people are right-handed. So they would operate the puppet with their right hand, and then the hands of the puppets would be with their left hand. So the majority of the residents on Sesame Street are left-handed."
+    },
+    {
+      "question_id": "29-04",
+      "episode_number": 29,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Nearly every day, a woman went to Embankment station on the London Underground. She sat until the next train arrived, but didn't get on it. She then left the same station contentedly, without speaking to anyone. Why?",
+      "clues": [
+        "Her late husband recorded an announcement used on the Underground.",
+        "The station retained his familiar voice after other announcements were replaced."
+      ],
+      "answer": "Tom: Yes, her name is Margaret McCollum, and she was once married to the man who recorded the phrase \"mind the gap\" for the Northern Line of the London Underground. He passed away in 2007. She visited the station to hear his voice, and when they changed to a new set of announcements, they kept just that one station with his old voice in his memory."
+    },
+    {
+      "question_id": "29-05",
+      "episode_number": 29,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In Dutch, Afrikaans, and Māori, it is known as \"thee\" or \"tee\". In the Middle East, China, and Russia, it is called \"shay\", \"chai\", and \"chay\" respectively. What caused this popular beverage to have two names worldwide?",
+      "clues": [
+        "Different trade routes carried the drink out of China.",
+        "The names reflect different source pronunciations, with one travelling mainly by land and the other by sea."
+      ],
+      "answer": "Emily: Yes, that's right. Basically it says tea traveled from China by land was named after the Mandarin or Cantonese word 'cha' and tea sent by sea was called 'tea.' So it's like... It says the saying 'tea' if by sea, 'cha' if by land."
+    },
+    {
+      "question_id": "29-06",
+      "episode_number": 29,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "When the game Among Us gained popularity in 2020, it was discovered that it had been in violation of the Geneva Convention for two years. Why?",
+      "clues": [
+        "The issue was not the game's plot or characters, but an image used in its medical area.",
+        "The protected emblem is reserved for medical services in armed conflict."
+      ],
+      "answer": "Tom: So between you, Kip and Wren, you got that one. It is the symbol of the Red Cross. It is just a red cross. And a lot of game designers in the past, including the folks from Among Us, have put it on the medical bay or the medical supply in their game. And international law, that symbol must be used for nothing else."
+    },
+    {
+      "question_id": "29-07",
+      "episode_number": 29,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "The Dutch company VanMoof shipped its bikes in big flat cardboard boxes for self-assembly. However, when shipped to the USA, many arrived damaged. A trivial change to the packaging caused a 70% drop in damages. What was it?",
+      "clues": [
+        "The change made delivery workers think the flat package held a different, fragile consumer product.",
+        "The bike label remained in small print while the main artwork suggested a large screen."
+      ],
+      "answer": "Kip: So that, because they were thinking that the box contained a large, expensive, flat screen TV, couriers and parcel handlers along the delivery chain were much more careful with the boxes overnight. The shipping damages dropped by 70 to 80%. And other bike companies have since taken the idea."
+    },
+    {
+      "question_id": "28-01",
+      "episode_number": 28,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Brown can help you think. White can help you work. And pink is soothing. What is it?",
+      "clues": [
+        "These are categories of sound rather than colors of objects.",
+        "Each name refers to a different kind of noise, including a familiar television-signal sound."
+      ],
+      "answer": "Tom: Yes, it is. Yeah, brown noise, white noise, and pink noise."
+    },
+    {
+      "question_id": "28-02",
+      "episode_number": 28,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1922, the Austrian physicist Lise Meitner gave her first public lecture on \"The Significance of Radioactivity in Cosmic Processes.\" She was surprised by the large number of women in the audience caused by an error in a newspaper. What was it?",
+      "clues": [
+        "A newspaper notice substituted a word that sounded similar to the scientific subject.",
+        "The mistaken subject was associated with cosmetics rather than radioactive science."
+      ],
+      "answer": "Tom: Yes, in 1922, Austrian physicist Lise Meitner gave a public lecture on radioactivity in cosmic processes and the newspaper typo'd it as 'cosmetic'."
+    },
+    {
+      "question_id": "28-03",
+      "episode_number": 28,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Abby and Bella can't decide where eat. Abby takes out a US one-cent coin and says, \"Let's use this to decide fairly.\" Abby is able to give herself an 80% chance of winning without Bella suspecting anything. How?",
+      "clues": [
+        "The coin is spun on a table rather than simply tossed into the air.",
+        "The head side is slightly heavier, changing which face tends to land uppermost."
+      ],
+      "answer": "Sabrina: Yeah, so basically Abby would say, \"Heads, you win. Tails, I win.\" And the thing is about US one cent coins is that they're weighted in such a way that the head is slightly heavier. So that around 80% of the time if you spin a coin on a table, heads will land face down, and then the tails up. So she wins. Sneaky! (snickers) Great button."
+    },
+    {
+      "question_id": "28-04",
+      "episode_number": 28,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "The funk band Vulfpeck released an album. However, even their indie band's die-hard fans haven't listened to it. Despite that, the band used the profits to fund one of their tours. How?",
+      "clues": [
+        "The album contains no audible music, so listeners could play it without disrupting anything.",
+        "Streaming services still paid royalties for plays, which the band directed toward touring costs."
+      ],
+      "answer": "Tom: Yes, the funk band Vulfpeck released an entirely silent album so their fans could listen to it when they didn't want to listen to anything, and they could take the money."
+    },
+    {
+      "question_id": "28-05",
+      "episode_number": 28,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Two men meet for a coffee in Malta. \"Sorry, I'm late,\" says Nick. \"The church clock was wrong.\" \"No, it wasn't,\" replies Joshua. \"I'm sure it was correct.\" They go outside to find that both of them were right. How was that possible, and what is the tradition behind it?",
+      "clues": [
+        "Maltese churches may display two clocks, one with the correct time and one deliberately showing a false time.",
+        "The false clock is meant to mislead the devil, not the people attending church."
+      ],
+      "answer": "Melissa: So traditionally Maltese churches have two clocks. The one on the right tells the correct time, and then the one on the left is the devil's time.\nTom: Because the left side is sinister.\nMelissa: Yeah, it's intended to... It's made to confuse the devil, so they can't turn up to steal anyone's soul."
+    },
+    {
+      "question_id": "28-06",
+      "episode_number": 28,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1955, the countries of India, Turkey, and Yugoslavia cut, processed, and sold 11 square miles of flowers – 70 million individual plants – to the United States. They went into storage untouched for the next 40 years. Why?",
+      "clues": [
+        "The flowers were poppies, purchased as a strategic reserve during the Cold War.",
+        "Their active ingredient could be processed into a powerful painkiller if a major conflict began."
+      ],
+      "answer": "Tom: Yes, in 1955, the US bought an enormous amount of poppies in order to have a stockpile of opiates, just in case the Cold War got hot."
+    },
+    {
+      "question_id": "28-07",
+      "episode_number": 28,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "So if you look at the media cases on a shelf, three of the titles are 'Grand Theft ALEX', 'Call of DRONA', and 'ÄPPLARÖ'S Creed'. Where are you?",
+      "clues": [
+        "The altered titles incorporate names of familiar furniture and storage lines.",
+        "They appear among staged display rooms in a retailer known for playful product names."
+      ],
+      "answer": "Taha: So it was IKEA. If you look at the media cases in IKEA, you will find 'Grand Theft ALEX', 'Call of DRONA', and 'ÄPPLARÖ’S Creed'."
+    },
+    {
+      "question_id": "27-01",
+      "episode_number": 27,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which person has the Guinness World Record for most claps in a lifetime?",
+      "clues": [
+        "The record holder is a familiar television personality.",
+        "She is associated with a long-running US game show and is often seen applauding contestants."
+      ],
+      "answer": "Tom: Yes. It is the hostess from Wheel of Fortune, Vanna White."
+    },
+    {
+      "question_id": "27-02",
+      "episode_number": 27,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In March 2018, soccer player Sanchez Watt was given a \"booking.\" That is, shown the yellow card by the referee. The referee didn't know the player, so a disagreement happened and the player was subsequently sent off. However, the referee relented and allowed Sanchez to stay. What happened?",
+      "clues": [
+        "The player's surname sounds like a question word in the referee's exchange with him.",
+        "The official initially mistook an answer about the player's name for dissent, then the misunderstanding was cleared up."
+      ],
+      "answer": "Tom: But yes, in this case, a question that was solved very quickly by the first person cutting in on what he thought was a joke, is that the player was called Watt and the referee took that as insubordination."
+    },
+    {
+      "question_id": "27-03",
+      "episode_number": 27,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "An everyday item has four tiny numbers, '8', '6', '4', and '2' embossed on it. Each number is more recessed than the previous one. What's the object?",
+      "clues": [
+        "The numbers measure remaining depth in thirty-seconds of an inch.",
+        "They provide a quick indication of when a car's rubber tread should be replaced."
+      ],
+      "answer": "Bill: So yes. These are numbers that indicate the amount of tread left on a tyre. The numbers represent 32nds, 32ths – it's so hard to say – of an inch. In the USA, the legal minimum tread depth is... I'm gonna change it to 1/16th of an inch. Hence the message \"replace by two\" below the numbers."
+    },
+    {
+      "question_id": "27-04",
+      "episode_number": 27,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "For the 15th anniversary of the film Titanic, James Cameron changed something due to a complaint from Neil deGrasse Tyson. What was it?",
+      "clues": [
+        "The disputed detail was visible in the night sky at the time of the ship's sinking.",
+        "The original film used an inaccurate star field, which was corrected for the anniversary release."
+      ],
+      "answer": "Tom: So yes, for the 15th anniversary of Titanic, after a complaint from Neil deGrasse Tyson, James Cameron made sure that the stars were right."
+    },
+    {
+      "question_id": "27-05",
+      "episode_number": 27,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 1966, Yoko Ono devised a chess set called \"Play It By Trust.\" It uses 32 standard chess pieces and an eight by eight square board. What was unusual about it?",
+      "clues": [
+        "Both players receive the same color of pieces.",
+        "As pieces move, it becomes hard to distinguish ownership, reflecting a message about war."
+      ],
+      "answer": "Amelie: Yeah, so, both players start with a full compliment of 16 white chess pieces. While it's possible to start a game in the usual manner, it becomes harder to remember which piece belongs to which player. The artwork created in 1966 is symbolic of the futility of war."
+    },
+    {
+      "question_id": "27-06",
+      "episode_number": 27,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Many skyscrapers miss out unlucky floor numbers, such as '13' in the West or '4' in China. However, when someone wants to visit the 70th floor of Trump World Tower, they have to press the elevator button marked 90. Why?",
+      "clues": [
+        "The building's lower commercial floors include unusually high-ceiling spaces that count as extra stories in its numbering.",
+        "The displayed floor count is higher than the number of physical floors, and buyers are told the number is not literal."
+      ],
+      "answer": "Tom: There are just floor numbers missed out all the way up. It's not specifically about 70 and 90. It's just that if you count up on the outside, there's 70 floors. But on the inside, you push number 90 to get there."
+    },
+    {
+      "question_id": "27-07",
+      "episode_number": 27,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "Feandra are a manufacturer of cat trees – a play tower for domestic cats. Once the purchaser has self-assembled the cat tree, the manufacturer provides two pages of extra instructions for a realistic reason. Why?",
+      "clues": [
+        "The extra pages are not for adding another section to the purchased tower.",
+        "They explain how to repurpose the shipping carton into a small playhouse for the pet."
+      ],
+      "answer": "Dani: The two pages of extra instructions were for how to turn the cardboard box itself into a little house for the cat."
+    },
+    {
+      "question_id": "26-01",
+      "episode_number": 26,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "On the 21st of August 2017, one NASA Twitter account blocked another for two hours. Why?",
+      "clues": [
+        "A major astronomical event took place that day.",
+        "The account names refer to two celestial bodies, one of which temporarily obscured the other."
+      ],
+      "answer": "Tom: Yep, and NASA's Moon Twitter account blocked NASA's Sun Twitter account for two hours on the 21st of August, 2017."
+    },
+    {
+      "question_id": "26-02",
+      "episode_number": 26,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Most hotels have room numbers in the place you'd expect them — about eye level outside your room door. However, a few hotels also have a second room number sign, positioned about one foot above the floor. Why?",
+      "clues": [
+        "The low signs are useful when smoke forces people to move near the floor.",
+        "Firefighters can also use them to identify rooms while crawling into a building."
+      ],
+      "answer": "Tom: You're absolutely right. It is accessibility. It is so that if there is smoke from a fire, and you're crawling along the floor, you can find your way out, but also firefighters coming in can look down and check the room numbers."
+    },
+    {
+      "question_id": "26-03",
+      "episode_number": 26,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In the UK, McDonald's sells chicken strips called Chicken Selects. A man found a hack to buy four Chicken Selects from McDonald's for less than the price of a three-pack of them. What was it?",
+      "clues": [
+        "He ordered menu items that each contained two of the chicken strips.",
+        "By removing the other ingredients and the wrappers, he paid less for four strips than for three sold on their own."
+      ],
+      "answer": "Jordan: The answer to this question is that he bought two chicken wraps but told the restaurant to remove everything else except the chicken. So he orders two chicken wraps. Each wrap contains two Chicken Selects. So four Chicken Selects in total. He then removed all of the optional ingredients: cucumber, lettuce, tomato, and mayo, as well as the tortilla wrap itself. This left just the four Chicken Selects on their own, which costs less than three Chicken Selects. And apparently this hack was posted by someone named \"Dazza\" on Facebook in December of 2022."
+    },
+    {
+      "question_id": "26-04",
+      "episode_number": 26,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "The password 'ji32k7au4a83' has been found in over 100 data breaches. Why are so many people using that set of characters?",
+      "clues": [
+        "The characters result from typing a common English phrase on a keyboard configured for another language.",
+        "The resulting keystrokes are associated with a Taiwanese input method."
+      ],
+      "answer": "Tom: So yes, that long string of characters is \"my password\" typed on a Taiwanese keyboard and sent through a lot of computer stuff."
+    },
+    {
+      "question_id": "26-05",
+      "episode_number": 26,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Nintendo released The Legend of Zelda: Twilight Princess on the GameCube and Wii consoles simultaneously. The Wii game is a mirrored version of the GameCube game. Why?",
+      "clues": [
+        "The Wii version was adapted for a motion-sensitive controller designed for right-handed use.",
+        "The hero was originally left-handed, so the developers mirrored the entire game world rather than redesigning him."
+      ],
+      "answer": "Becky: In the original games, Link is left-handed. However, the Wii had the facility of the Wii Remote for such things as sword fighting. And since most people are right-handed, it made sense to turn Link into a right-handed character for the Wii version. And rather than remodel the character, they lazily mirrored the entire game world."
+    },
+    {
+      "question_id": "26-06",
+      "episode_number": 26,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "South Korean supermarkets have found an ingenious way of reducing the number of bananas that people throw away at home. How do they package them?",
+      "clues": [
+        "The fruit in a single package is not all at the same stage of ripeness.",
+        "The bananas are separated from their original bunch and arranged to ripen in sequence over several days."
+      ],
+      "answer": "Tom: Yes, South Korean supermarkets started packaging up bananas as a gradient of ripeness."
+    },
+    {
+      "question_id": "26-07",
+      "episode_number": 26,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 2022, a pickup truck hit a car outside a shopping center in Roseville, California. Although the driver fled in their vehicle, police investigating the wreck soon arrested the culprit. They needed a little mental agility, rather than witnesses or CCTV. How?",
+      "clues": [
+        "The collision transferred an identifying mark from the fleeing vehicle onto the damaged car.",
+        "Investigators read an embossed plate impression in reverse to identify the truck."
+      ],
+      "answer": "Xyla: Yeah, so that was exactly right. An imprint of the truck's license plate became embossed onto the car that it hit, and so they just had to read the license plate number backwards and identify the correct vehicle."
+    },
+    {
+      "question_id": "25-01",
+      "episode_number": 25,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In which film's end credits are four specific letters printed in a different typeface throughout?",
+      "clues": [
+        "The altered letters are the four bases represented by DNA.",
+        "The film is a science-fiction story whose title also contains those letters."
+      ],
+      "answer": "Tom: Yep. It is about DNA re-sequencing and... It's cased based on genetics, I think, if I remember vaguely. And so those four letters, A, T, G, C, the four bases of DNA, are in a different font throughout the credits."
+    },
+    {
+      "question_id": "25-02",
+      "episode_number": 25,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Software engineer Kent Mitchell was reviewing some code for a defense company. He informed them that the program had numerous memory leaks. They replied, \"Of course it leaks.\" Why was the issue never fixed?",
+      "clues": [
+        "The software ran inside a weapon with a limited operational lifespan.",
+        "The program would reach its target and be destroyed before the memory problem became consequential."
+      ],
+      "answer": "Tom: They worked out how long that missile could possibly take to reach its target, doubled it, figured out that it's not gonna break in that time, and just did not bother fixing the bug, 'cause it wasn't worth it."
+    },
+    {
+      "question_id": "25-03",
+      "episode_number": 25,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In the reception area of the Australian Red Cross, there is a set of eight electronic thermometer-type displays that are regularly updated. The displays are labelled with two or three symbols from a selection of five. What motivation do they provide?",
+      "clues": [
+        "Each display tracks the available supply of a different blood group.",
+        "The live levels encourage visitors to donate blood."
+      ],
+      "answer": "Brian: So yeah, there's eight thermometers displayed in the Australian Red Cross that show the current levels of the eight major blood types in their supply."
+    },
+    {
+      "question_id": "25-04",
+      "episode_number": 25,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "According to legend, in the Middle Ages, people often signed various papers and documents using a symbol and a certain action. This tradition partly lives on today. What was that symbol and action?",
+      "clues": [
+        "The mark resembles a letter used by people who could not write their names.",
+        "After making the mark, they pressed a kiss to it as a sign of sincerity."
+      ],
+      "answer": "Tom: Yes, they do. That is the right answer. They sign with a cross. They kiss that cross as a sign of sincerity. And that is, according to legend, where we get the idea of \"sealed with a kiss\" and where we get the cross meaning kiss."
+    },
+    {
+      "question_id": "25-05",
+      "episode_number": 25,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "So in rural parts of the US, some people cause whimsical mischief by walking around the town armed with circular red stickers. How?",
+      "clues": [
+        "The stickers are added to a familiar warning sign featuring a local animal.",
+        "The red dot transforms the pictured deer into a Christmas character."
+      ],
+      "answer": "Sarah: Oh, I feel like, yeah, no. So in the run up to Christmas, some people would add red circles to the deer crossing signs, which ironically look exactly like the kangaroo signs that we see here in Australia.\nTom: That's the iconic Australian thing!\nSarah: Yes. So they make them look like Rudolph the Red-Nosed Reindeer. One reported instance of this happening was in Limestone County, Athens in Alabama in 2014."
+    },
+    {
+      "question_id": "25-06",
+      "episode_number": 25,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 2000, soccer player Lee Todd was standing just in front of the referee. Once the referee started the match, Todd managed to break a football record just two seconds later. How?",
+      "clues": [
+        "The record was for the fastest sending-off in a match.",
+        "The referee's whistle startled him, and his immediate reaction counted as unsportsmanlike conduct."
+      ],
+      "answer": "Tom: His exact words were: (bleep) me, that was loud!\" At which point... the referee blows his whistle again and sends him off for ungentlemanly conduct, or unsportsmanlike conduct. That is two seconds where he is immediately red-carded and off just for being shocked that someone just blew a very loud whistle in his ear."
+    },
+    {
+      "question_id": "25-07",
+      "episode_number": 25,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 2015, officials from San Francisco's Public Utilities Commission confirmed that dogs had caused a car to be destroyed, nearly killing its owner. How?",
+      "clues": [
+        "The dogs did not physically strike the car.",
+        "Repeated urine corroded a streetlight's metal base until the pole fell onto the parked vehicle."
+      ],
+      "answer": "Nicholas: So dog urine accelerated the corrosion of the metal base of the street lamp and the pole fell over onto a car, narrowly missing the driver."
+    },
+    {
+      "question_id": "24-01",
+      "episode_number": 24,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why did Elvis Presley's manager sell badges that said, \"I hate Elvis\"?",
+      "clues": [
+        "The manager had a reputation for business savvy and saw that critics were also a potential market.",
+        "Selling the anti-star merchandise let him profit from both positive and negative attention."
+      ],
+      "answer": "Tom: And this time, you get to drop the mic, Mark. 'Cause that was exactly the right answer. It was Colonel Tom Parker, who had a very good eye for business and just decided, you know what, someone's gonna sell these, so I will as well."
+    },
+    {
+      "question_id": "24-02",
+      "episode_number": 24,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In an advert from 2001 that was later banned, a young boy is seen buying three cans of soda, but only taking the third one away with him. What is the plotline?",
+      "clues": [
+        "He uses two cans of one brand as a makeshift step.",
+        "That lets him reach a different drink on a vending machine's higher row."
+      ],
+      "answer": "Tom: So, yes. In an advert from 2001, a boy buys two cans of Coca-Cola from a vending machine so he can stand on them and get to the Pepsi button."
+    },
+    {
+      "question_id": "24-03",
+      "episode_number": 24,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Three metallic items in a row with rubber symbols for Pause, Stop, and Play on them. However, they do not operate anything to do with media. What are they?",
+      "clues": [
+        "The symbols are fitted to the controls of a car owned by one person.",
+        "The pedals were customized in Russia to resemble media-player buttons."
+      ],
+      "answer": "Jabrils: So yes, a guy in Russia modified his car, so his pedals read Pause, Stop, and Play."
+    },
+    {
+      "question_id": "24-04",
+      "episode_number": 24,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "After a serious incident that happened in 1963, singer Frank Sinatra always kept a roll of dimes with him. He was even buried with them. These days, they wouldn't be necessary. What's the story?",
+      "clues": [
+        "The incident involved Sinatra's son being kidnapped.",
+        "Before mobile phones, the coins ensured he could use a public payphone in an emergency."
+      ],
+      "answer": "Tom: You're completely right, Mark. Frank Sinatra always kept a roll of dimes on him, just in case he needs to use a payphone for being kidnapped or other emergencies."
+    },
+    {
+      "question_id": "24-05",
+      "episode_number": 24,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "This listener question has been sent in by Norman Liang. On certain days, kids in Hong Kong are given a breakfast such as two eggs with a sausage, or sweetcorn with a couple of dumplings. Why?",
+      "clues": [
+        "The food is arranged to resemble a three-digit number.",
+        "It is meant to encourage students before an important test by wishing them a perfect score."
+      ],
+      "answer": "Virginia: Let me give you a little bit more information. These breakfasts literally look like the number 100. It's meant to be motivation to get a hundred percent in your exam. So sort of lucky, but not like a backstory tied to some elaborate things. There are other presentations too, like a hot dog with two piles of rice, or a banana with two donuts. So you can go nuts with the kind of food, just as long as it looks like 100 to give that like, \"You can do it, kid.\""
+    },
+    {
+      "question_id": "24-06",
+      "episode_number": 24,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Scottish soccer club Inverness Caledonian Thistle decided to use an AI camera system to livestream one of their matches. However, viewers were left disappointed when the camera kept shifting its focus away from the ball. What went wrong?",
+      "clues": [
+        "The camera's tracking software latched onto a feature of a match official instead.",
+        "The linesman's bald head repeatedly drew the camera away from play."
+      ],
+      "answer": "Tom: Yes, Inverness Caledonian Thistle's match was disrupted for viewers when the AI system tracked the linesman's bald head instead of the ball."
+    },
+    {
+      "question_id": "24-07",
+      "episode_number": 24,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "The famous Pantheon in Rome was built by filling the space between the walls with earth. Once the dome had been built, how did the authorities encourage the enthusiastic locals to take away the earth for them?",
+      "clues": [
+        "The workers were not paid a standard wage for the excavation.",
+        "A valuable incentive was scattered through the earth they were asked to remove."
+      ],
+      "answer": "Mark: So that's right. That's the answer. They scattered gold coins in the soil."
+    },
+    {
+      "question_id": "23-01",
+      "episode_number": 23,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In the Māori language of New Zealand, which country is known as Wīwī?",
+      "clues": [
+        "The word echoes a short French affirmation.",
+        "It refers to a country whose French name begins with the same sound."
+      ],
+      "answer": "Tom: The Māori took Wīwī from the French \"Yes, yes\" as the name for France."
+    },
+    {
+      "question_id": "23-02",
+      "episode_number": 23,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "A cellist is killed when she is due to travel to an orchestra rehearsal. She is found at 20 yards from her house, with her cello and bow on her right-hand side. She's wearing a white blouse, black mini-skirt, and a three-quarters length coat with a red brooch on it. The coat contains an iPhone, house keys, and a debit card. Why is this scene suspicious?",
+      "clues": [
+        "The decisive detail is not the location of the cello or the personal items.",
+        "The outfit would be impractical for a cellist preparing to perform."
+      ],
+      "answer": "Karen: So the answer is just that a cellist wouldn't wear a miniskirt if they were on their way to perform."
+    },
+    {
+      "question_id": "23-03",
+      "episode_number": 23,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 2018, what did a Californian branch of McDonald's do to display their support for International Women's Day?",
+      "clues": [
+        "The gesture changed the restaurant's most recognizable visual mark for a day.",
+        "Turning the familiar arches upside down made them resemble a letter associated with women."
+      ],
+      "answer": "Tom: So, yes, in 2018, a Californian branch of McDonald's flipped their M upside down as a publicity stunt for International Women's Day."
+    },
+    {
+      "question_id": "23-04",
+      "episode_number": 23,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Enid takes a vitamin pill and a painkiller once a day. She has two of each type left. However, she spills all four tablets on the floor, and they look identical. How can she take her meds now without getting some more meds?",
+      "clues": [
+        "She does not need to identify which individual tablet belongs to which medicine.",
+        "Dividing every tablet into equal halves lets her take one of each type on both days."
+      ],
+      "answer": "Becky: I knew you would. Yep, so if she just cuts every single pill in half and has a half of every single pill, she will have one painkiller and one vitamin tablet, and have one painkiller and one vitamin tablet left for the next day."
+    },
+    {
+      "question_id": "23-05",
+      "episode_number": 23,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Why does the field of the California Golden Bears American football team have one more line next to each end zone, compared to any other college football field in the USA?",
+      "clues": [
+        "The extra marking identifies a geological feature that crosses the area.",
+        "The fault line is associated with a nearby California earthquake zone."
+      ],
+      "answer": "Tom: Anything can happen. But yes, the additional line on the California Golden Bears field is the Hayward. So part of the San Andreas Fault."
+    },
+    {
+      "question_id": "23-06",
+      "episode_number": 23,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In the game Super Smash Bros. Ultimate players can summon other characters to assist in a fight. Which character cannot be summoned when the battle takes place in the Wii Fit Studio?",
+      "clues": [
+        "The answer is a character from a different video-game franchise, known for being a vampire.",
+        "The gym contains mirrors, which the character traditionally cannot appear in."
+      ],
+      "answer": "Stuart: No, not a Nintendo vampire. Technically a Konami vampire. No, nobody's gonna, nope. You are correct with vampire. Basically the character Alucard, isn't it? Who is Dracula's son. First appeared in Castlevania III: Dracula's Curse in 1992. Facts. But he's the hero of Castlevania: Symphony of the Night, which is the big one. And he cannot be summoned to the Wii Fit Studio, because they have mirrors and... I don't know why he won't go in. Perhaps he just hates not seeing his own reflection."
+    },
+    {
+      "question_id": "23-07",
+      "episode_number": 23,
+      "question_number": 7,
+      "segment_type": "bonus",
+      "question": "Would anybody like to guess, 'cause this is one of my favourite things. Would anybody like to guess what Alucard's actual first name is? Because Alucard is like an alias he uses. His real surname is Țepeș, as Vlad Dracul, but his first name is?",
+      "clues": [
+        "The character's surname is Țepeș, while Alucard is only an alias.",
+        "His given name is an ordinary-sounding one beginning with A; a later line reveals a surprisingly theatrical middle name."
+      ],
+      "answer": "Tom: Adrian. There we go.\nStuart: Yes! His real name is Adrian Țepeș.\nBecky: How is \"Jeff\" close to \"Adrian\"?\nStuart: Because it was very prosaic. He didn't come in with a vampire name.\nTom: It's semantically close, you know?\nStuart: Yeah. But his middle name is Fahrenheit. So his full name is Adrian Fahrenheit Țepeș."
+    },
+    {
+      "question_id": "22-01",
+      "episode_number": 22,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which TV show has the numbers 35 and 56 in its logo?",
+      "clues": [
+        "The logo formats the numbers like entries in a scientific reference chart.",
+        "The matching element symbols are bromine and barium."
+      ],
+      "answer": "Tom: The \"Br\" and \"Ba\" in Breaking Bad are made up to look like the elements from the periodic table, and those are bromine and barium, 35 and 56."
+    },
+    {
+      "question_id": "22-02",
+      "episode_number": 22,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Air Force One, the US presidential aircraft, has made more takeoffs than landings. How's that possible?",
+      "clues": [
+        "Air Force One is a radio call sign assigned to the plane carrying the US president, not the plane's permanent name.",
+        "The president's status changed while the aircraft was in flight, so the aircraft's call sign changed before it landed."
+      ],
+      "answer": "Tom: So the transition of power happened while Air Force One was carrying the president, and thus it just became any other plane."
+    },
+    {
+      "question_id": "22-03",
+      "episode_number": 22,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Mesa Verde is a famous set of 13th century dwellings built into a cliff in Colorado. Scientists can accurately estimate when it was first built and when it was abandoned, using the same method two different ways. What are they?",
+      "clues": [
+        "Wooden beams preserve annual growth rings that can be compared with known climate patterns.",
+        "Matching characteristic years in the timber helps date when construction took place and when the site was last occupied."
+      ],
+      "answer": "Mehdi: Since you said it, it is the answer. So I guess you win. Examining the rings in tree trunks is the answer.\nAli: Yeah.\nTom: How?\nMehdi: The last tree felled to construct the Mesa was cut in the year 1281. So they know when was the last tree was cut, I guess. And then, counted backwards from there to get a more accurate reading from the rings.\nTom: How on earth do they know that was cut down in 1281?\nMehdi: So basically you are looking at the rings in the trees, tree trunks. You can see the pattern of weather and climate in those rings. Like if there was a drought, or there was a very cold year or something. It shows in the rings. They'll be more packed or more spaced. So you will see the weather pattern for many years in the tree trunks. And that way...\nTom: And you can match that to all the other records.\nMehdi: Yeah, match that to the record, and you know exactly when that happened."
+    },
+    {
+      "question_id": "22-04",
+      "episode_number": 22,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In Danish, it's called the 'war of the ants'. Other countries call it 'ant football', 'anthill', or 'fleas'. 1% of it is from out of this world. It's largely disappeared, having been replaced by coloured rectangles. What is it?",
+      "clues": [
+        "It is a kind of visual interference that appeared on analogue television when no station was tuned in.",
+        "A small portion comes from cosmic microwave background radiation, while digital displays replaced it with colored blocks."
+      ],
+      "answer": "Tom: Blue screen of death. So yes, the war of the ants, snowstorm... I mean, white noise is the technical term. It's the white noise on old analogue televisions when they're not tuned to a channel. And yeah, 1% of it is from cosmic microwave background radiation. So it's the afterglow from the Big Bang."
+    },
+    {
+      "question_id": "22-05",
+      "episode_number": 22,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "You arrive at a fairground with a friend. You see a carousel in the far distance. \"Oh, I love these traditional English fairs,\" you say. \"That carousel was originally built in North America, not Britain,\" replies your friend. How could they tell?",
+      "clues": [
+        "The giveaway is the direction in which the ride turns.",
+        "American and British carousels rotate in opposite directions."
+      ],
+      "answer": "Ali: Yes. But yes. American carousels turn counterclockwise. British go clockwise. And that's easy to see at a distance."
+    },
+    {
+      "question_id": "22-06",
+      "episode_number": 22,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1948, scientists George Gamow and Ralph Alpher released an academic paper. They credited their friend Hans as a co-author, even though he didn't really help to write the paper. What is Hans's surname?",
+      "clues": [
+        "The paper's author list was arranged to evoke the first three Greek letters.",
+        "The surname rhymes with a familiar word for a farm animal's young, but is spelled Bethe."
+      ],
+      "answer": "Tom: Spot on. His last name was Bethe."
+    },
+    {
+      "question_id": "22-07",
+      "episode_number": 22,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A children's book has these illustrations: a tree with five branches in different directions; a sun peeking through a two-pane window frame; a mountain with three peaks, the central one being highest. What is the book for?",
+      "clues": [
+        "The pictures turn Chinese characters into memorable visual scenes.",
+        "The drawings help children remember how to write the shapes of the symbols."
+      ],
+      "answer": "Saf: So the pictures are basically trying to demonstrate concepts. So of a tree, a sun, mountains in a visual way. So you've got these symbols. So you've got the tree with the five branches, which makes that symbol, but sort of looks like a tree. Then you've got the sun peeking through a window frame. So you've got a symbol there with the little dots. And then you've got a mountain with three peaks. So with the one being highest, and then the symbol is you've got the two, and you've got the one that's higher in the middle. So it's basically trying to find visual cues for these symbols to make it easier for children to remember. So it's like, oh, what was this symbol? Oh, it's that mountain. Okay, I know how it goes. It's those three lines with the one in the middle bigger than 'em."
+    },
+    {
+      "question_id": "22-08",
+      "episode_number": 22,
+      "question_number": 8,
+      "segment_type": "main",
+      "question": "In 1963, which film director boasted that he was able to get 28,000 extras to work just for food?",
+      "clues": [
+        "The extras were not a human crowd.",
+        "The director's famous thriller features a large group of birds, and he joked that they worked for chicken feed."
+      ],
+      "answer": "Tom: It is Alfred Hitchcock with the movie The Birds. 28,000 birds. And he said, \"They all worked for chicken feed, except for the vultures, who had their own agents.\""
+    },
+    {
+      "question_id": "21-01",
+      "episode_number": 21,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What's known in Swahili as a kipilefti?",
+      "clues": [
+        "The word names a common road feature that drivers encounter.",
+        "In Swahili, the plural changes the beginning of the word."
+      ],
+      "answer": "Tom: A roundabout is the right answer. Yes, a roundabout or a traffic circle in Swahili. The word for more than one of them is vipilefti, because in Swahili, plurals change the start of the word."
+    },
+    {
+      "question_id": "21-02",
+      "episode_number": 21,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Why is there a 'BAR' symbol on one-armed bandits?",
+      "clues": [
+        "The earliest machines did not necessarily pay out cash.",
+        "A winning symbol advertised a small wrapped confection that could be dispensed as the prize."
+      ],
+      "answer": "Tom: You know what? You're close enough, I'm gonna give you it. It's a bar of chewing gum."
+    },
+    {
+      "question_id": "21-03",
+      "episode_number": 21,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "During an international soccer match one evening in May 2018, the Tunisian goalkeeper lay down on the ground during the second half so that the rest of his team could run off the pitch to find their dates. Why?",
+      "clues": [
+        "The match was played during Ramadan.",
+        "The goalkeeper gave teammates a moment to break their fast at sunset."
+      ],
+      "answer": "Melissa: That was good. So, yeah. The goalkeeper laid down on the ground, so that the teammates could break their fast, 'cause it was during Ramadan."
+    },
+    {
+      "question_id": "21-04",
+      "episode_number": 21,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "A sleeping woman is found at the arrivals lounge at Heathrow Airport, London. She has no possessions or ID with her. However, once security guards saw she was wearing her watch upside down, they knew which country she'd been visiting. Where was she from?",
+      "clues": [
+        "The analogue face appears to change the time by roughly five and a half hours when turned upside down.",
+        "The relevant time zone is shared by India and the United Kingdom's half-hour difference."
+      ],
+      "answer": "Tom: India is absolutely the right answer. India has a five and a half hour time difference."
+    },
+    {
+      "question_id": "21-05",
+      "episode_number": 21,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "If you look at a British home constructed in the late 18th century, it is likely that its bricks are larger than those in a house from the early part of that century. Why?",
+      "clues": [
+        "A brick tax was introduced to raise money for war expenses.",
+        "Making bricks larger reduced the number subject to the tax, until a later rule charged extra duty above a size limit."
+      ],
+      "answer": "Sabrina: But to answer, to get it all together, this tax for these bricks was introduced to recoup the cost of the American Revolutionary War. The word 'excise' on the brick showed that tax had been paid on them. And from 1803, an act was introduced that charged double duty for bricks over 10 by 5 inches. So you couldn't keep scamming the system. Yeah."
+    },
+    {
+      "question_id": "21-06",
+      "episode_number": 21,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "On the night of October 5th, 2001, people in a motley assortment of boats, inflatables, kayaks, and canoes waited in McCovey Cove, a small inlet of San Francisco Bay, hoping to catch a possible fortune. What was that fortune?",
+      "clues": [
+        "A record-setting slugger was playing at the stadium overlooking the cove.",
+        "The object sought was a home-run ball that could later sell for millions."
+      ],
+      "answer": "Tom: Yep, Barry Bonds' 71st home run in a season."
+    },
+    {
+      "question_id": "21-07",
+      "episode_number": 21,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 1920, some US juice manufacturers would sell their wares as a brick. People could add the brick to a gallon of water to reconstitute the juice. On the packaging was a warning that virtually all their customers would ignore. Why?",
+      "clues": [
+        "During Prohibition, grape juice bricks were legal to sell, unlike wine.",
+        "The warning told buyers how to avoid accidentally fermenting the juice into alcohol."
+      ],
+      "answer": "Taha: So it was like, \"Oh no! If you follow these instructions, you might accidentally have wine. That would be terrible!\" So in the Prohibition era, vineyards turned their produce into bricks of grape juice, which were entirely legal to sell. Two such warnings included, \"Warning, after dissolving the brick in a gallon of water, do not place the liquid in a jug in the cupboard for 20 days, because then it would turn into wine.\" Which is hilarious."
+    },
+    {
+      "question_id": "20-01",
+      "episode_number": 20,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In printing terminology, what are also known as shrieks, bangs, and screamers?",
+      "clues": [
+        "All three nicknames refer to the same punctuation mark.",
+        "It is used to add emphasis at the end of an exclamation."
+      ],
+      "answer": "Tom: Yes, absolutely right. The printing terms for exclamation marks include shrieks, bangs, and screamers."
+    },
+    {
+      "question_id": "20-02",
+      "episode_number": 20,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "A US TV network for young children had a daily feature to wish viewers happy birthday. Their names and ages would appear on a crawler text banner at the bottom of the screen. One day, every age happened to be the same. How is that possible?",
+      "clues": [
+        "The birthday greetings all aired on a date that occurs only every four years.",
+        "The young viewers had birthdays on February 29, making their ages line up on that broadcast."
+      ],
+      "answer": "Tom: It ends in the number two. I wasn't certain. So yes, this was the Sprout network in 2008. And all the ages of the birthday greetings lined up, because it was February 29th on a leap year."
+    },
+    {
+      "question_id": "20-03",
+      "episode_number": 20,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 1946, the team running John F. Kennedy's local election campaign persuaded a janitor called Joe Russo to run against him, even though he had no political experience. Why?",
+      "clues": [
+        "The campaign found a person with exactly the same name as Kennedy's opponent.",
+        "The extra candidate was intended to divide voters who might otherwise support the popular local politician."
+      ],
+      "answer": "William: John F. Kennedy's Democratic opponent for Massachusetts 11th Congressional District was a popular local counselor. Although it's unlikely he knew about the scheme himself, JFK's campaign team convinced a local janitor to run a ballot paper in return for favors. The idea was to confuse voters with two candidates that had the same name."
+    },
+    {
+      "question_id": "20-04",
+      "episode_number": 20,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "There is a statue of Winston Churchill outside the British Embassy in Washington, DC. The positioning of the statue is very precise, due to something about Churchill's background. What is it?",
+      "clues": [
+        "Churchill had one American parent and one British parent.",
+        "The statue stands across the boundary so that one foot is on each side."
+      ],
+      "answer": "Tom: He has one foot in America and one foot on... what is questionably British soil, depending on how you'd take the definitions, because he had an American mother and a British father."
+    },
+    {
+      "question_id": "20-05",
+      "episode_number": 20,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 1963, Heinz Meixner wanted to drive his girlfriend, Margarete Thurau, back home. In order to do so, he had to take the windshield off his rented sports car. Why?",
+      "clues": [
+        "He was helping her escape East Berlin for West Berlin.",
+        "Removing the windshield let their low sports car slip under a checkpoint barrier at speed."
+      ],
+      "answer": "Dani: That's absolutely right. In 1963, Heinz Meixner took the windshield off his rented sports car so that he could help smuggle his girlfriend, Margarete, under the security barrier that guarded the entrance to West Berlin."
+    },
+    {
+      "question_id": "20-06",
+      "episode_number": 20,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In some parking locations, a driver may be required to use a cardboard disc to indicate their time of arrival. How did ingenious Italians find a way of greatly extending their allowed time without anyone helping them?",
+      "clues": [
+        "The disc's time indicator normally has to be advanced by hand.",
+        "An analogue clock mechanism was attached so the displayed arrival time advanced automatically."
+      ],
+      "answer": "Tom: It's literally an adapted clock mechanism from an analogue clock stuck on the back of the disc, so that the hour hand is the thing that's rotating. So over 12 hours, it does a complete spin round and shows you the next time."
+    },
+    {
+      "question_id": "20-07",
+      "episode_number": 20,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "On the tiny volcanic island of Manam Motu, off the coast of Papua New Guinea, nobody speaks of north, south, east, or west. Why?",
+      "clues": [
+        "The island's central volcano provides a natural reference point.",
+        "The local directional system uses inward, seaward, clockwise, and counterclockwise instead of compass points."
+      ],
+      "answer": "Bill: Yes. And it's specifically, they have four words. Their versions of north, south, east, or west, their use for coordinate wording is: inland, towards the sea, clockwise, counterclockwise. Those are the four directions in their native language. Specifically, and forgive my pronunciation, if you're from Manam Motu: Auta, ilau, ata, and awa. Inland, towards the sea, clockwise, and counterclockwise."
+    },
+    {
+      "question_id": "19-01",
+      "episode_number": 19,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What was invented by Caleb Bradham in 1903 to prevent dyspepsia?",
+      "clues": [
+        "Dyspepsia means indigestion.",
+        "The drink was first called Brad's Drink."
+      ],
+      "answer": "Tom: Pepsi. Absolutely right. It was originally called Brad's Drink. And then Bradham– Bradham was a drugist, and he believed helped with indigestion, and he called it Pepsi."
+    },
+    {
+      "question_id": "19-02",
+      "episode_number": 19,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Complete the title of this Slate article from 2010: \"The Big Red Word vs the Little Green Man – the international war over...\" what?",
+      "clues": [
+        "The title contrasts North American exit signs with a widely used international pictogram.",
+        "The disagreement is about sign design and standards."
+      ],
+      "answer": "Tom: So yes, the title of the Slate article was \"The International War Over Exit Signs.\""
+    },
+    {
+      "question_id": "19-03",
+      "episode_number": 19,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In the basement of a Massachusetts office building, there's a collection of 315,000 index cards. Each card has two things typed on it. One would make sense to you, and the other probably wouldn't. What is the purpose of this index?",
+      "clues": [
+        "The collection belongs to a major dictionary publisher.",
+        "The second entry is derived by reversing the spelling of the first, making it useful for matching word endings."
+      ],
+      "answer": "Cleo: So the answer is the backward index of the Merriam-Webster Dictionary, which allows you to find words with the same ending. This is an index that is sorted alphabetically by the second backward word."
+    },
+    {
+      "question_id": "19-04",
+      "episode_number": 19,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In some industrial processes, conveyor belts were used to convey hot ashes or foundry sand. In 1957, B.F. Goodrich patented a simple improvement that allowed the belt surface to cool down for a lot longer. What was the difference?",
+      "clues": [
+        "The belt used the same material and needed no added parts.",
+        "A half-twist makes the loop a one-sided surface, so the whole belt can be used before the hot side returns."
+      ],
+      "answer": "Tom: I can't easily demonstrate this in audio, but yeah, if you get a strip, put a half twist in it, link them up and trace your finger around, you'll go all the way around the outside and inside, and so you got twice the belt. That meant that it could cool down. So yes, B.F. Goodrich's patent was for a Möbius strip belt, so the surface had much longer to cool down, because you got twice the surface basically for free."
+    },
+    {
+      "question_id": "19-05",
+      "episode_number": 19,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "From 1979 to 2007, the residents of the North American town, Naco, would hold a famous volleyball match. In the early years, the ball was in danger of bursting. The annual tradition stopped when conditions became too difficult to play. Why?",
+      "clues": [
+        "Naco straddles the US–Mexico border, and players used the border fence as the net.",
+        "Barbed wire could puncture the ball; later, a higher barrier made the match impractical."
+      ],
+      "answer": "Devin: Correct. They built a bigger border wall. So that they could no longer play the game. So the answer is that Naco lies on the US–Mexico border. And when the town was divided in two by the construction of the border fence itself, locals defiantly started to play volleyball over the border. And they were using the border fence as the net, and the border fence had barbed wire across the top of it. And so they had to cover the barbed wire with carpet so that the ball wouldn't burst if it got caught in it and punctured. But as security increased over the years, as it happens in the US, the height of the wall was raised. And thus you were no longer able to to play volleyball. They still do occasionally, but it's a very, very tall fence now, and it's not a regular game of volleyball."
+    },
+    {
+      "question_id": "19-06",
+      "episode_number": 19,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "During a baseball game in 1981, Amos Otis hit a valid pitch, which slowly rolled over the foul line. It was originally ruled to be a foul ball. However, after some debate, he was allowed to walk to first base. Why?",
+      "clues": [
+        "A player from the opposing team intervened while the ball was rolling toward the line.",
+        "The umpire treated the player's breath as interference rather than natural wind."
+      ],
+      "answer": "Tom: So yes, this is May 27th, 1981. Seattle Mariners and Kansas City Royals. The third basement got down on all fours and blew on a baseball that was rolling along the foul line, and that caused it to cross the line. That made it a foul. And the umpires were like, \"There's no rule against it.\" So there was a long argument and dispute. And eventually they agreed to overturn it. It was ruled in."
+    },
+    {
+      "question_id": "19-07",
+      "episode_number": 19,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 1963, an Australian rules football pitch in Coburg, Melbourne had a lot of rainwater on its playing surface. One person was able to clear the water without anyone else using a technique that was already popular in Russia. What was it?",
+      "clues": [
+        "The technique used powerful moving air rather than drainage equipment.",
+        "A helicopter's rotor wash dispersed the surface water."
+      ],
+      "answer": "Simone: Yeah. After bad weather had cancelled all their fixtures the previous week, the Victorian Football Association employed a helicopter pilot to fly over the pitch. The breeze from the helicopter's rotors helped to disperse the surface water and dry out the pitch. The same technique has been used by a German football team in 2014 and an Alabama college football team in 2018."
+    },
+    {
+      "question_id": "18-01",
+      "episode_number": 18,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What can have a blood pressure of 301/80?",
+      "clues": [
+        "The end-of-show version of the teaser gives the figures as 300/180.",
+        "A creature with a very long neck needs high pressure to pump blood upward."
+      ],
+      "answer": "Tom: Yes, absolutely right. Specifically the heart of a giraffe needs that much blood pressure. The pressure up at the head is more like a human, but the pressure down there where it's having to pump it up is 300/180."
+    },
+    {
+      "question_id": "18-02",
+      "episode_number": 18,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "A British man unwraps his sandwich to find that it's been cut into 16 tiny squares. Why?",
+      "clues": [
+        "The cut was deliberate rather than a factory error.",
+        "He had paid for the sandwich using many small coins, so the seller returned the same kind of fiddly treatment."
+      ],
+      "answer": "Tom: Yes, allegedly a British man received a sandwich cut into 16 tiny pieces, because he paid with a lot of small change."
+    },
+    {
+      "question_id": "18-03",
+      "episode_number": 18,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "To solve a problem at their school, boys at Panchayat Union Middle School used some hosepipe, drainage pipes, and a few water cans that had been cut diagonally. The total cost was just 600 rupees. What had they devised?",
+      "clues": [
+        "The students were replacing an inadequate toilet arrangement.",
+        "The cut water cans served as urinals, with the hose providing clean water and the drainpipe carrying waste away."
+      ],
+      "answer": "Jay: Yes, it says here in the notes, instead of urinating on the wall of their compound, they used this equipment to install a more conventional men's bathroom. The hose pipe attached to a tap provided clean water. The drain pipe took the nasty stuff away. And sliced through on a diagonal, the water cans look remarkably similar to urinals."
+    },
+    {
+      "question_id": "18-04",
+      "episode_number": 18,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In China, why are large, rectangular pieces of cardboard given to people dressed as bears and pandas, among other costumes?",
+      "clues": [
+        "The cardboard is a novelty cheque for a lottery prize.",
+        "Winners may have to appear publicly to collect prizes, and costumes help keep their identities hidden."
+      ],
+      "answer": "Tom: It's a condition of the lottery that you collect your prize in person, and you take part in publicity. But if you rock up in a giant costume, whatever that happens to be, your face is not gonna be on screen. So everyone isn't gonna know to come to you for money."
+    },
+    {
+      "question_id": "18-05",
+      "episode_number": 18,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "J.M. Barrie's story Peter Pan was originally a play and then a book. Over the years, Barrie made various improvements to the story. However, one change — the addition of fairy dust — was required for a non-creative reason. What was it?",
+      "clues": [
+        "Children had been imitating the character's ability to fly.",
+        "The added magic was meant to discourage them from jumping off beds or out of windows."
+      ],
+      "answer": "Kip: So, J.M. Barrie was constantly updating the story, and when he found out that children were injuring themselves by jumping off beds, he added fairy dust to try and stop it."
+    },
+    {
+      "question_id": "18-06",
+      "episode_number": 18,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Lara fancies getting a pet, so she visits her local pet store in Geneva. She says, \"Do you have a guinea pig? I'd like to buy one.\" The shop owner refuses. She asks to buy a parrot or a chinchilla the same way. Again, she's denied, even though they're in stock. Why?",
+      "clues": [
+        "Swiss animal-protection law requires certain social species to have company of their own kind.",
+        "Guinea pigs, parrots, and chinchillas cannot be kept as lone pets under this rule."
+      ],
+      "answer": "Tom: I think it's kinda the opposite of that! Yes, the 2008 Animal Protection Ordinance states that social animals must be permitted interaction within their species."
+    },
+    {
+      "question_id": "18-07",
+      "episode_number": 18,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A viral video shows an astronaut in a space suit, walking slowly on a rugged surface. He is holding a Mexican flag. Suddenly, the illusion is broken when a car drives past. What was the video's purpose?",
+      "clues": [
+        "The apparent lunar landscape was actually a badly maintained urban road.",
+        "The stunt drew local authorities' attention to the road's poor condition, and repairs followed."
+      ],
+      "answer": "Jason: The answer here is to highlight the poor state of the city's roads."
+    },
+    {
+      "question_id": "17-01",
+      "episode_number": 17,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why did the writer George Bernard Shaw call his garden shed London?",
+      "clues": [
+        "The name gave his staff a convenient explanation when visitors came calling.",
+        "They could say he was away in the capital."
+      ],
+      "answer": "Tom: No, it was so when unwanted visitors called, his staff could say, \"I'm terribly sorry, Mr. Shaw is in London today.\""
+    },
+    {
+      "question_id": "17-02",
+      "episode_number": 17,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 2015, after 47 minutes, Nicolò Falcone received a payout of $20,580 after staying in prison as long as possible. Why?",
+      "clues": [
+        "The prison was a space on a familiar board game, not a real jail.",
+        "Remaining there was a winning strategy in the 2015 World Monopoly Championship; the prize matched the total cash in a US set."
+      ],
+      "answer": "Tom: Nicolò Falcone was the 2015 World Monopoly Championship winner, and his strategy was stay in jail as long as possible."
+    },
+    {
+      "question_id": "17-03",
+      "episode_number": 17,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "The company Fisher & Norris were very proud of their 'Eagle'-brand anvils. Their tempered cast iron anvils greatly improved the health and safety of blacksmiths using them thanks to one key advantage. What was it?",
+      "clues": [
+        "The anvils were made using a patented process involving iron and steel.",
+        "They reduced the loud ringing that could damage blacksmiths' hearing."
+      ],
+      "answer": "Karen: Right, so they were made of... They had a special patented process for the iron and the steel that they used, so that there wouldn't be a loud ringing sound when you hit the anvil. And that can eventually cause deafness in blacksmiths. And so they would advertise their anvils as not causing deafness."
+    },
+    {
+      "question_id": "17-04",
+      "episode_number": 17,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Less than two years after the first Catholic Bishop of Orlando was ordained, his diocese grew to over 1,500 times its original size, at least according to the letter of the Catholic Church's laws. How?",
+      "clues": [
+        "The diocese includes the Kennedy Space Center, from which Apollo 11 departed.",
+        "Under an old canon-law rule, jurisdiction over unclaimed territory followed the point of departure, making the Orlando bishop the Bishop of the Moon."
+      ],
+      "answer": "Tom: Yeah, Stuart, you're spot on. The rule covered instances where land wasn't already claimed by another diocese, and determined that the new jurisdiction depended on the starting point of the journey. So, because the Bishop of Orlando covered the Kennedy Space Center, which you mentioned, Becky! You said that so early on. and I'm just, I can't give that as a hint. We're only like 20 seconds into the question here. So Apollo 11 departed from within that diocese. Orlando's Bishop is now the Bishop of the Moon."
+    },
+    {
+      "question_id": "17-05",
+      "episode_number": 17,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "During the 2009 elections of Lok Sabha, India's lower parliament, a suspicious number of power cuts took place. However, rather than an act of hindrance or intimidation, the perpetrators really wanted voters to turn up and vote. Why?",
+      "clues": [
+        "The outages made it harder to see what was happening at people's homes.",
+        "Candidates used the darkness to distribute money in exchange for votes."
+      ],
+      "answer": "Stuart: Basically the idea was when it's completely dark, the political representatives could walk from house to house, giving the bribes to everyone who would sell their vote."
+    },
+    {
+      "question_id": "17-06",
+      "episode_number": 17,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1903, a movie director was in a hurry to have his films developed and distributed before they were pirated. Two of his short films were able to be converted into 3D decades later. How was that possible?",
+      "clues": [
+        "Georges Méliès shot the scenes with two cameras at once.",
+        "He sent the films to laboratories on opposite sides of the Atlantic in parallel; the paired viewpoints later enabled stereo 3D."
+      ],
+      "answer": "Tom: In order to speed things up, he took two shots at the same time, sent one to the laboratories in Europe, the other one to America. That way it couldn't be leaked, passed on, forwarded to America, because they got it as fast as Europe did. Barring the shipping delay. Literally the shipping delay. Yeah, you're absolutely right. Georges Méliès tried to defeat movie pirates by filming his scenes with two separate cameras at the same time. And many years later, someone realised that that basically means you've got a stereo picture with just a little bit of work."
+    },
+    {
+      "question_id": "17-07",
+      "episode_number": 17,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "It's 8 inches wide by 10.75 inches high. It's usually red, and if it's not, it's usually a big deal. What is it?",
+      "clues": [
+        "The dimensions match the cover of a well-known American weekly magazine.",
+        "Its frame is normally red, but has changed color for a handful of special issues."
+      ],
+      "answer": "Rebecca: The red border on the Time magazine is 8 inches wide by 10.75 inches high. And it's usually red, but there have been five times that it has not been red."
+    },
+    {
+      "question_id": "16-01",
+      "episode_number": 16,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which movie did James Cameron pitch by writing the letter S and two lines?",
+      "clues": [
+        "The drawing turned the film title into a dollar sign.",
+        "Cameron added an S to the title of a science-fiction film that already existed."
+      ],
+      "answer": "Tom: He took the logo for Alien, put the S after it, and then made it into a dollar sign. And that was his pitch for the $180 million grossing Aliens."
+    },
+    {
+      "question_id": "16-02",
+      "episode_number": 16,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Why is this a sequence: Granny Smith, Hello Kitty, a Smurf?",
+      "clues": [
+        "The items are ordered by height, using apples as the unit.",
+        "A Granny Smith is one apple high, Hello Kitty two apples high, and a Smurf three."
+      ],
+      "answer": "Tom: You are right. A Granny Smith is one apple high, Hello Kitty is two apples high, and a Smurf is three apples high. The fourth in the sequence would obviously be a Smurf with an apple on its head."
+    },
+    {
+      "question_id": "16-03",
+      "episode_number": 16,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In Madrid's Plaza de Toros Las Ventas, there is a statue of a local man taking off his hat in salute. He's facing the bust of a British Nobel Prize winner. Who was that, and who paid for this memorial?",
+      "clues": [
+        "The Nobel laureate was Alexander Fleming, whose discovery indirectly helped bullfighters.",
+        "Matadors wounded by bulls had better odds of surviving infections after penicillin became available."
+      ],
+      "answer": "Mehdi: That's what it says. Matadors, who had been gored by the bulls, had a better chance of survival after Alexander Fleming's discovery of penicillin. So, yeah."
+    },
+    {
+      "question_id": "16-04",
+      "episode_number": 16,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Waffle House is a restaurant chain that has 1,900 locations concentrated in the south-east USA. How does one federal agency keep things running under trying circumstances by using the 'Waffle House Index'?",
+      "clues": [
+        "FEMA informally monitors whether locations are operating during severe weather.",
+        "A green/yellow/red status reflects the restaurant's operating condition and helps indicate how badly an area has been affected."
+      ],
+      "answer": "Tom: The Waffle House Index is how many Waffle Houses, which are normally 24 hours, are actually up and operating. They are famous for their resilience, for their getting through no matter what. Like they will try and get supplies. They will open the restaurant in any circumstances they can. So FEMA has a traffic light system. Green is like, Waffle House is open, full menu, everything's good. Yellow is, \"Eh, maybe they've got no power.\" They're still serving. Red is, the restaurant is closed because it's severely damaged. We probably need to get some people out there."
+    },
+    {
+      "question_id": "16-05",
+      "episode_number": 16,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In his black and white photography series, Magnetism, Ahmed Mater uses a cubical magnet and a large scattering of iron filings all around. What is he trying to convey?",
+      "clues": [
+        "The filings are arranged around a central black cube.",
+        "The image echoes pilgrims circling the Kaaba during Hajj or Umrah."
+      ],
+      "answer": "Ali: The magnetism from the central cube causes the filings to form into natural circles, mimicking the pilgrims circling around the Kaaba seven times in an anti-clockwise direction called the Tawaf."
+    },
+    {
+      "question_id": "16-06",
+      "episode_number": 16,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "A baby is born, and a few minutes later, she becomes two years old. How is that possible?",
+      "clues": [
+        "The puzzle concerns a traditional South Korean age-counting system.",
+        "A newborn starts at age one and everyone gains a year on New Year's Day, while zero is not counted."
+      ],
+      "answer": "Tom: Zero. They skip zero. In the most common Korean system, you start at age one at birth. And so if that happens a few minutes before midnight on New Year's Eve, you are almost immediately two years old after birth."
+    },
+    {
+      "question_id": "16-07",
+      "episode_number": 16,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A man cut a tiny hole in his window shade. He continues to cut out a series of holes of different shapes and sizes, even though the results stayed largely the same. What was he doing?",
+      "clues": [
+        "The experiment was Isaac Newton's study of light and color.",
+        "A prism split a narrow beam into an oblong spectrum; additional holes extended it rather than changing its form."
+      ],
+      "answer": "Saf: Mehdi gets one. So Newton abandoned London after the Great Plague and returned to Cambridge where he experimented with light and colour. Putting small holes in his window blind during the daytime provided a beam of light. He put a prism in front of it, and it turned into an oblong shaped rainbow of colours. So Mehdi had the rainbow set there as well. Adding more holes to the blind simply extended the length of the oblong. So you guys were really good, and you got Newton there as well, so well done. I'll give 80% of that to Mehdi."
+    },
+    {
+      "question_id": "15-01",
+      "episode_number": 15,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which component must be fitted to commercial airlines but cannot legally be used by passengers?",
+      "clues": [
+        "It is accessible to passengers in an aircraft bathroom.",
+        "It provides a safe place to extinguish a cigarette if someone ignores the smoking ban."
+      ],
+      "answer": "Tom: It's an ashtray. All commercial airliners must still have an ashtray in the bathroom. Despite the smoke detectors. Despite the warnings. Because if someone ignores all of that, they still need to stub out their cigarette somewhere safe."
+    },
+    {
+      "question_id": "15-02",
+      "episode_number": 15,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Stockholm resident Elfrida Carlson worked as a tax inspector. Her job was to locate people who were not paying their taxes for dog ownership. What did she do to track them down?",
+      "clues": [
+        "She visited addresses where unlicensed dogs might be present.",
+        "She imitated different dog barks, prompting dogs inside to answer."
+      ],
+      "answer": "Tom: So she visited addresses where unlicensed dogs might be present, and barked outside the door, and apparently that was enough. She was able to mimic about 20 different types of dog barks."
+    },
+    {
+      "question_id": "15-03",
+      "episode_number": 15,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Performance artists Marina Abramovic and Ulay finished their romantic and work relationship in typically grandiose fashion by walking for 90 days in roughly east and west directions. How and where did they say goodbye?",
+      "clues": [
+        "They began at opposite ends of the Great Wall of China and walked toward each other.",
+        "The project had originally been planned as a way to meet and marry, but permission delays outlasted their relationship."
+      ],
+      "answer": "Sabrina: Nah, they just walked from opposite ends of the Great Wall of China, and then they met in the middle to say goodbye."
+    },
+    {
+      "question_id": "15-04",
+      "episode_number": 15,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Ringo Starr auctioned his copy of the Beatles' White Album for charity in 2015. Apart from it being in his possession, there was a clear way to prove that it was his personal copy of the album. How?",
+      "clues": [
+        "The White Album copies were numbered.",
+        "Ringo's was stamped with copy number one."
+      ],
+      "answer": "Tom: He has album copy number one. And all the copies of the White Album— It was designed by pop artist Richard Hamilton, and it was his idea as a joke. They are all limited edition. Millions and millions of copies of this album were originally stamped and numbered. Later on they just kind of printed text, but they all have an increasing number of how many copies have been sold. And Ringo has number one."
+    },
+    {
+      "question_id": "15-05",
+      "episode_number": 15,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 2012, the British art dealer Jeff Salmon bought 250,000 pounds of new first and second class postage stamps from the Royal Mail. He didn't use any of them. Why?",
+      "clues": [
+        "The purchase came just before the Royal Mail raised postage prices.",
+        "The stamps carried class rather than a fixed price, so he later resold them at a discount while retaining a profit."
+      ],
+      "answer": "Taha: But yeah, he bought 'em just before the price of postage was about to rise. In 2012, the Royal Mail announced that the price of stamps was going to rise by an average of 35%. And he basically bought them at a lower price when they were still available. And then when the deadline had passed, he just sold them to businesses at a 10% discount. Everyone makes money."
+    },
+    {
+      "question_id": "15-06",
+      "episode_number": 15,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Adopted in 1912, Australia's coat of arms is supported by a kangaroo on the left and an emu on the right. Why were these specific local animals chosen to represent the emergent country?",
+      "clues": [
+        "The motto beneath the coat of arms was 'Advance Australia'.",
+        "Both animals move forward but cannot travel backwards, making them symbols of progress."
+      ],
+      "answer": "Tom: Yes. That's it, Sabrina. Neither of them can move backwards."
+    },
+    {
+      "question_id": "15-07",
+      "episode_number": 15,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A British man performs a service on ten different occasions, for people who are very grateful. However, he is forbidden from doing it an 11th time. What is it?",
+      "clues": [
+        "He was a sperm donor.",
+        "UK rules limit a donor's sperm to creating ten families, partly to reduce the risk of half-siblings unknowingly marrying."
+      ],
+      "answer": "Melissa: So in the UK, donations from the sperm donor can only be used to create ten families. After that, no more."
+    },
+    {
+      "question_id": "14-01",
+      "episode_number": 14,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "According to the joke, what element should have the symbol Ah?",
+      "clues": [
+        "It is not a real chemical element.",
+        "The answer is a familiar expression for an unexpected revelation."
+      ],
+      "answer": "Tom: You know what, you're nearly there. It's the element of surprise."
+    },
+    {
+      "question_id": "14-02",
+      "episode_number": 14,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "The hypermarket chain Kaufland has an illustration on its packets of spaghetti. At the top, it shows a messy tangle of pasta noodles wrapped around a fork. However, the spaghetti at the bottom becomes perfectly straight. Why?",
+      "clues": [
+        "Some of the strands have different thicknesses.",
+        "The pasta drawing itself forms the product's barcode."
+      ],
+      "answer": "Tom: Yep, some of the spaghetti strands are thicker than others. There's the black and white lines on that illustration. It lines up and you just scan the spaghetti as your bar code."
+    },
+    {
+      "question_id": "14-03",
+      "episode_number": 14,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Although it's a Christmas song now, Baby, It's Cold Outside was written by Frank Loesser to perform at dinner parties held at his New York home almost all year round. The song was written for a specific reason. What was it?",
+      "clues": [
+        "Loesser and his wife performed it for their guests.",
+        "It was a courteous musical signal that the dinner party was over and guests should leave."
+      ],
+      "answer": "Dani: And I'm glad, you are absolutely right. It was the gentle way of telling the guests that the dinner party was over and they should leave. \"The evening has been so very nice. So glad you dropped in.\""
+    },
+    {
+      "question_id": "14-04",
+      "episode_number": 14,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In World War II, 14 Royal Air Force airfields had the FIDO system fitted. It consisted of a tank, pipes, and pairs of rails that ran down the sides of the runway. And it allowed British and Allied aircraft to land when enemy planes were not in the skies. What did FIDO do?",
+      "clues": [
+        "The system burned huge quantities of fuel along the runway.",
+        "Its heat dispersed fog so pilots could see the runway; its flames also made the airfield conspicuous to enemies."
+      ],
+      "answer": "Tom: So yes, FIDO was the Fog Investigation and Dispersal Operation, and it lit runways on fire to burn off fog."
+    },
+    {
+      "question_id": "14-05",
+      "episode_number": 14,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Santiago de Compostela Cathedral has been a place of pilgrimage since the Middle Ages. It takes eight people to swing its 80 kilogram incense burner on a 65 metre rope, making it one of the world's largest. Why do locals claim it was necessary in the past?",
+      "clues": [
+        "Pilgrims arrived after walking long distances and were believed to carry an unpleasant smell and illness.",
+        "The giant incense burner was said to clear the stench inside the cathedral."
+      ],
+      "answer": "William: The incense burner, known as Botafumeiro, smoke expeller. Well, that's what it was known as. It was said to be used to remove the stench and supposedly illness from pilgrims that had walked many, many miles to the cathedral."
+    },
+    {
+      "question_id": "14-06",
+      "episode_number": 14,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Early one morning in 2021, a German man fell down his stairs and broke his back. This led to him winning a large payout in court, despite the accident being nobody's fault. Why?",
+      "clues": [
+        "He was walking from his bedroom to his home office at the start of his workday.",
+        "The court treated the route as an insured commute to his workspace."
+      ],
+      "answer": "Tom: He was commuting along an insured route, and the court of appeal said that yes, his employer's insurer was liable, because he was commuting from home to his workspace."
+    },
+    {
+      "question_id": "14-07",
+      "episode_number": 14,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "On Friday morning, Rachel takes the elevator to the fifth floor of her office building. When she returns the next day to retrieve a forgotten coat, the same journey takes about one minute longer, even though she performs two fewer actions. Why?",
+      "clues": [
+        "Rachel is Jewish and does not press elevator buttons on the Sabbath.",
+        "The building uses Sabbath mode, which stops at every floor automatically."
+      ],
+      "answer": "Bill: Yes, it is in Sabbath mode. And so it is knowing that the building has a lot of Jewish either residents or users, depending what the building is. It is set up on Saturdays, the door opens at the bottom, it goes to the next floor. The door opens on that floor, it goes to the next floor. No one can call the elevator, so it just is operating for anyone who possibly could take it. And that's why by doing too fewer actions, the journey took a minute longer."
+    },
+    {
+      "question_id": "13-01",
+      "episode_number": 13,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why does the University of California, Berkeley have parking spots marked \"NL Reserved\"?",
+      "clues": [
+        "The letters abbreviate a two-word honorific.",
+        "The university reserves spaces for Nobel Laureates."
+      ],
+      "answer": "Tom: Correct. Yep, that is reserve parking for the Nobel Laureates."
+    },
+    {
+      "question_id": "13-02",
+      "episode_number": 13,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "Michael Mannion from Staffordshire, UK, has a large illustration from Where's Waldo? on his ceiling. Why?",
+      "clues": [
+        "The ceiling is in his workplace, which visitors attend.",
+        "He is a dentist and uses the picture to distract patients while they lie back."
+      ],
+      "answer": "Tom: It's... so you're right. People are lying down and looking up, and that is a distraction for them as he pokes around in their teeth. He is a dentist."
+    },
+    {
+      "question_id": "13-03",
+      "episode_number": 13,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 1805, Francisco Goya completed the painting, La maja vestida, of a reclining young lady. The first version of the same woman, painted a few years earlier, had an important difference. At any one time, only one version was put on display by the original owner. Why?",
+      "clues": [
+        "The two paintings show the same woman in clothed and nude versions.",
+        "The owner could swap them depending on which visitors were present."
+      ],
+      "answer": "Simone: So one is of the lady fully naked. And that was the original. That was the Maja desnuda, which is the \"Naked Woman\" I think. And then they painted a second version of it, where she's fully dressed, and you could actually switch back and forth. And apparently in the 19th century, it was common to have clothed and nude versions of the same artwork, which could be swapped if you wish to share the blushes of any visitors."
+    },
+    {
+      "question_id": "13-04",
+      "episode_number": 13,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In Lakehurst, New Jersey, there is a loop of yellow chain that is 72 feet long by 15 feet wide. But it should be about 11 times larger. Why is it there?",
+      "clues": [
+        "The loop is a scale outline of a famous airship.",
+        "It marks the Hindenburg crash site; the full-sized outline would be impractically large."
+      ],
+      "answer": "Tom: They wanted to build a giant outline of the crash site that is utter impractical, just as you said, Devin. So they built one to-scale, and there is a loop of chain that is 1:11 scale of the Hindenburg, in a field in New Jersey."
+    },
+    {
+      "question_id": "13-05",
+      "episode_number": 13,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Congressman and lawyer Clement Vallandigham was defending Thomas McGehan in a murder trial. McGehan was accused of shooting a well-known tough guy, Thomas Myers, in the stomach. How did Vallandigham get his client acquitted?",
+      "clues": [
+        "The defense argued that Myers had shot himself while drawing a gun.",
+        "Vallandigham demonstrated how it could happen, accidentally shooting himself with a loaded revolver; his client was eventually acquitted."
+      ],
+      "answer": "Devin: The answer is that Vallandigham was demonstrating how it might have been the case for Myers to draw his gun from his pocket and accidentally shoot himself in the process and shoot himself in the stomach. And while Vallandigham was performing this demo, he'd forgotten about his own partially loaded gun, which he'd been using to test things. And when he pulled the gun out, he accidentally squeezed the trigger and shot himself in the stomach, demonstrating that it was indeed possible for the victim to have shot himself. The lawyer perished a few days later."
+    },
+    {
+      "question_id": "13-06",
+      "episode_number": 13,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1805, the scientist Alexander von Humboldt was working in France. He imported a large number of specially-made glass tubes from his native Germany. How did he find a way to avoid the large import duty on scientific equipment?",
+      "clues": [
+        "He sealed the tubes without filling them.",
+        "Their label described the contents as German air, which customs treated as duty-free."
+      ],
+      "answer": "Tom: Scientist Alexander von Humboldt, working in France, imported a large number of specially made glass tubes cheaply, by sealing them up and putting on a label that said \"German Air.\""
+    },
+    {
+      "question_id": "13-07",
+      "episode_number": 13,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "On the Netflix television show Love is Blind, contestants go on a series of dates where they cannot see the person that they are talking to. Great show. Throughout the program, the producers give participants distinctive gold-effect goblets to drink from. Why?",
+      "clues": [
+        "The opaque glasses help editors cut together conversations recorded at different times.",
+        "They also give the series a recognizable visual style."
+      ],
+      "answer": "Cleo: And so the producers were worried that they wouldn't be able to jump back and forth to different parts of the conversation to make it make sense. And so the opaque glasses— They also had an additional reason: they were aesthetically helpful to distinguish the series from other shows. There's a creator of Love is Blind, told Variety, \"When you turn on the show, you know it's our show.\" But that's the secondary reason. Continuity is the first reason."
+    },
+    {
+      "question_id": "12-01",
+      "episode_number": 12,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What is the hottest thing in the known universe?",
+      "clues": [
+        "It is a laboratory experiment rather than an astronomical object.",
+        "The particle accelerator achieved trillions of degrees."
+      ],
+      "answer": "Tom: It's the Large Hadron Collider. In 2012, they achieved a temperature of 5.5 trillion degrees Kelvin, which is roughly 5.5 trillion degrees Celsius, Which is about 350,000 times hotter than the centre of the sun, and the hottest thing in the known universe."
+    },
+    {
+      "question_id": "12-02",
+      "episode_number": 12,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "After Helen finishes work, everything she sees turns slightly purple for a few minutes, even though no one else around her is affected the same way. What is her occupation?",
+      "clues": [
+        "She works in a virtual television studio surrounded by bright green surfaces.",
+        "After staring at green all day, her color perception briefly shifts toward its opposite."
+      ],
+      "answer": "Tom: We actually had weather presenter, but anyone who works in a big virtual studio spends a lot of time staring at a green screen. Their vision will go a little bit purple for a little while after they leave."
+    },
+    {
+      "question_id": "12-03",
+      "episode_number": 12,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "A factory made a range of furniture for a particular company that was 20% smaller than full size. The furniture is not for petite people, and in fact, it's unlikely it will receive much use at all. What was its purpose?",
+      "clues": [
+        "The pieces were placed in show homes for prospective buyers.",
+        "Smaller furniture makes the rooms appear more spacious."
+      ],
+      "answer": "Nahre: It's to be placed in the show homes of new housing estates."
+    },
+    {
+      "question_id": "12-04",
+      "episode_number": 12,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "How did the face of an unknown young woman from the 1880s become the most kissed woman in history?",
+      "clues": [
+        "A death mask of an unidentified woman from the Seine became a widely copied model.",
+        "Her face was used for CPR training mannequins, including Resusci-Anne."
+      ],
+      "answer": "Tom: But yes, this is the body of an unknown woman who was pulled out of the Seine in the late 1880s. No one knew who she was. The pathologist thought she was beautiful, and made a plastic cast of her face. That became a common design that was used for masks. So when a toymaker was asked to make a full-size CPR doll, that's the mask he used. It can still be used to this day and it is known as Resusci-Anne, and no one knows what her name was."
+    },
+    {
+      "question_id": "12-05",
+      "episode_number": 12,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "A person drives to work in their car. After hearing something on the radio, they leave their car at work and drive home in something else at the end of their shift. They park in a school yard some distance from home, and walk the rest of the way. Why?",
+      "clues": [
+        "The radio report warned that snow was coming.",
+        "The worker drove the snowplow home and left it near the house so it would be ready for the morning route."
+      ],
+      "answer": "Trace: So the bad weather is coming, and they are the driver of the snowplow. So they have to drive the snow plow so they can do that in the morning."
+    },
+    {
+      "question_id": "12-06",
+      "episode_number": 12,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In January 1990, two men from Seattle hit on an idea for a new design of eyeglasses. After selling a million pairs, they closed down their company in 2009, after which time their designs would hit a problem. What were they selling?",
+      "clues": [
+        "The product was a novelty worn around New Year's Eve.",
+        "When the year gained another digit, the original design left no opening through which to see."
+      ],
+      "answer": "Tom: Yes, they were. Straight in there, Jordan. Absolutely right. 1990 was the first year they came up with the idea. Obviously you could have done it in the '80s, but that that was when they came up with the idea. They sold a lot of them and 2009, after that, you start getting a '1' in the way. And that just covers up your— It hasn't stopped other people doing the design. This was Richard Sclafani and Peter... gonna hope I'm pronouncing it right, Cicero, who hit on an idea for novelty glasses after a music jam in January 1990. The market became oversaturated with knockoffs, so they left the industry in 2009, and after that, there wasn't really a hole in the numbers to look through. So Jordan, straight in there. You're absolutely right. It was novelty glasses."
+    },
+    {
+      "question_id": "12-07",
+      "episode_number": 12,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In 2015, Canadian politician Sheldon Bergson completely changed his name to trick people into voting for him. What unusual name did he use?",
+      "clues": [
+        "The name was intended to resemble a none-of-the-above ballot option.",
+        "He placed a Z at the start so his name would appear near the bottom of the ballot."
+      ],
+      "answer": "Jordan: So yes, the name that he changed his name to was Above Znoneofthe, and his idea behind that was that he wanted to pick up votes from people who thought that they were voting for none of the above in an effort to effectively make use of political apathy. And it did not quite work in his favor as he was not elected."
+    },
+    {
+      "question_id": "11-01",
+      "episode_number": 11,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which distilled alcoholic drink, when added to ice, becomes something a child could consume legally without any ill effects?",
+      "clues": [
+        "The riddle depends on how the phrase 'added to ice' sounds when spoken.",
+        "The resulting word names a sweet confection, not an alcoholic drink."
+      ],
+      "answer": "Tom: It's a riddle. It's very much a sideways look at this. You are adding distilled alcoholic drink to ice. Which means you are adding liquor to ice, which means you're making liquorice and..."
+    },
+    {
+      "question_id": "11-02",
+      "episode_number": 11,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1935, the US bombed outside Hilo city, Hawaii for one week. Why?",
+      "clues": [
+        "Lava from Mauna Loa threatened the city.",
+        "Geologists hoped bombing the volcano's slopes would divert the flow into a trench."
+      ],
+      "answer": "Tom: Geologists arranged for bombs to be dropped on a nearby volcano to slow down the flow of lava that was approaching Hilo city."
+    },
+    {
+      "question_id": "11-03",
+      "episode_number": 11,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "What kind of company uses the \"10-8-42 rule\" in its advertising?",
+      "clues": [
+        "The numbers describe the hands' positions on an analog clock face.",
+        "A watchmaker uses the arrangement to frame its logo in product advertisements."
+      ],
+      "answer": "Grady: So the kind of company that uses the 10-8-42 rule in its advertising is a watch manufacturer, and in this case it was specifically Seiko that uses those exact numbers in its ads."
+    },
+    {
+      "question_id": "11-04",
+      "episode_number": 11,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "At the end of the 19th century, a certain tradition became popular in the US. This directly caused an increase in tetanus cases, and the cases were called 'patriotic tetanus'. What caused it?",
+      "clues": [
+        "The injuries came from poorly constructed fireworks.",
+        "Shrapnel from Fourth of July celebrations could break the skin and lead to tetanus."
+      ],
+      "answer": "Tom: Yes, pat-riotic tetanus, or pay-triotic tetanus, depending on how you wanna pronounce it, was a common way to get tetanus on July the 4th, at the end of the late 19th century, thanks to some very dodgy fireworks."
+    },
+    {
+      "question_id": "11-05",
+      "episode_number": 11,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "It's rumoured that the legendary soul singer Jackie Wilson consumed handfuls of tablets to make the show better. But what were the tablets for?",
+      "clues": [
+        "The tablets were not medicinal and did not change his voice.",
+        "Salt pills made him sweat more during his energetic performances."
+      ],
+      "answer": "Tom: He did salt tablets to make him sweat."
+    },
+    {
+      "question_id": "11-06",
+      "episode_number": 11,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "From August the 8th to 11th, 2019, the largest convention of its type was held in Las Vegas. The attendance fee was 300 US dollars, cash. You couldn't buy tickets online beforehand, and no other form of payment was acceptable. What was the conference about, and why was it so inflexible?",
+      "clues": [
+        "It was DEF CON, a major hacker conference.",
+        "The organizers wanted to avoid creating a record that could expose attendees to state or federal phishing investigations."
+      ],
+      "answer": "Tom: And the most hostile Wi-Fi network in the world. You just wanna keep your phone in airplane mode anywhere near the convention hotel, because someone will have set up a spoof cell tower and a spoof Wi-Fi thing nearby. It is an enormous conference.\nIn their words, they don't want to be a target of any state or federal phishing expeditions. Because every summer, there'll be a glut of news stories that come out about, \"Yep, someone's found a way to just tap into this ATM and get all the money out of it. Yep, someone's found a way to hack your car, so it just drives on its own now.\" Like those stories all come out of DEF CON, and a lot of folks who go do not want the paper trail that they were there."
+    },
+    {
+      "question_id": "11-07",
+      "episode_number": 11,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A sign outside a hotel room has a \"+1\" at the end of it. Why?",
+      "clues": [
+        "The sign is a room number, not a guest count.",
+        "A room marked 419 + 1 avoids displaying the number 420, whose sign was often stolen."
+      ],
+      "answer": "Vanessa: It actually doesn't say what hotel it is, but I can finally reveal that the room says 419 + 1, to stop people stealing a sign that says 420 on it."
+    },
+    {
+      "question_id": "10-01",
+      "episode_number": 10,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "One weekend, I notice that there are four different days in the week that begin with the letter T. What are they?",
+      "clues": [
+        "Two are the usual Tuesday and Thursday.",
+        "The riddle relies on two everyday words for days: today and tomorrow."
+      ],
+      "answer": "Tom: It is Tuesday, Thursday, today, and tomorrow. I'm sorry."
+    },
+    {
+      "question_id": "10-02",
+      "episode_number": 10,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "According to the Stress Management Center in North Carolina, USA, an estimated $700 million of US business was lost on May the 13th, 2005. The situation was three times worse in 2009, 2012, and 2015. Why is that?",
+      "clues": [
+        "The date fell on a Friday.",
+        "Each of the later years had three Friday the 13ths, and the claim attributed lost business to people's superstition."
+      ],
+      "answer": "Tom: So yes, the Stress Management Center said that $700 million of US business was lost because of Friday the 13th, and it was three times worse those years, because there were three more Friday the 13ths."
+    },
+    {
+      "question_id": "10-03",
+      "episode_number": 10,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "So, a Californian car bears the registration plate, 710 ON. What type of car is it, and why?",
+      "clues": [
+        "The vanity plate reads differently when viewed upside down.",
+        "The inverted letters spell 'no oil', a joke suited to an electric car."
+      ],
+      "answer": "Marques: No oil? It's a Tesla?\nHayley: Yes!"
+    },
+    {
+      "question_id": "10-04",
+      "episode_number": 10,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Why did some British police forces start giving out free lollipops?",
+      "clues": [
+        "Police handed them out as nightclubs were closing.",
+        "The sweets encouraged rowdy, drunk crowds to stay quiet as they left and avoid waking nearby residents."
+      ],
+      "answer": "Tom: As the nightclub was kicking out, as a big group of rowdy, drunk people went out into the night, the police handed out lollipops to try and keep people quiet while they got away and didn't wake up the residents. You are absolutely right."
+    },
+    {
+      "question_id": "10-05",
+      "episode_number": 10,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In 2012, the athlete Maria Dmitrienko from Kazakhstan won a gold medal at an international shooting competition. However, a mistake at the medal ceremony caused her country's team to complain, so the ceremony was restaged. What went wrong?",
+      "clues": [
+        "The organizers were not prepared for Kazakhstan to win.",
+        "They played the parody national anthem from the film Borat instead of Kazakhstan's actual anthem."
+      ],
+      "answer": "Wren: Instead of the actual Kazakhstan national anthem being played, a parody anthem from Borat was played at this event."
+    },
+    {
+      "question_id": "10-06",
+      "episode_number": 10,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Why might a company advertise a telephone number that is one digit longer than its actual number?",
+      "clues": [
+        "Toll-free vanity numbers are often designed to spell words.",
+        "Telephone systems stop processing digits once the number has matched, so an extra letter can be dialed harmlessly."
+      ],
+      "answer": "Tom: 1-800-MATTRESS would— is one letter too long, but it doesn't matter, 'cause by the time you press a second S, it's through. 1-800-CONTACTS. There's all sorts of numbers like that, where they just add an extra one. It's called vanity overdial."
+    },
+    {
+      "question_id": "10-07",
+      "episode_number": 10,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "Metallica's tour took 11,592 days to do this. Khawla Al Romaithi did this in just over three and a half days. What was the feat?",
+      "clues": [
+        "The feat involved reaching all seven continents.",
+        "Metallica's final concert of the tour was in Antarctica; Khawla Al Romaithi set a speed record by visiting every continent in three and a half days."
+      ],
+      "answer": "Marques: So Metallica's tour took 11,592 days to perform in all seven continents. And as we know now, Romaithi was able to visit all seven in three and a half days. Both world records."
+    },
+    {
+      "question_id": "9-01",
+      "episode_number": 9,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why did the comedian Leslie Hope change his name to Bob Hope?",
+      "clues": [
+        "Shortening Leslie to Les makes the name sound like a description of having no hope.",
+        "The explanation involves how a name appeared in phone books and directories."
+      ],
+      "answer": "Tom: Which means it would show up in the phone book and in directories as...\nLuke: Hopeless."
+    },
+    {
+      "question_id": "9-02",
+      "episode_number": 9,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1985, it was reported that some flocks of sheep in the town of Blaenau Ffestiniog in Wales had been quarantined. Without that, millions of pounds worth of infrastructure would've become obsolete. What had they done and how had they done it?",
+      "clues": [
+        "The sheep had learned to cross cattle grids without using the usual route.",
+        "The flock was isolated to keep the learned behavior from spreading to other sheep."
+      ],
+      "answer": "Tom: So yes, in 1985, some sheep in Blaenau Ffestiniog in Wales were quarantined because they had learned to roll across cattle grids."
+    },
+    {
+      "question_id": "9-03",
+      "episode_number": 9,
+      "question_number": 3,
+      "segment_type": "bonus",
+      "question": "There was another one. I mean, we don't have bonus points here, but 1997, a group of sheep in Hampshire came up with a completely different technique for getting across cattle grids. So, other than the rolling... Put yourself in the mind of a sheep, how else might they have done it?",
+      "clues": [
+        "The alternate technique involved one sheep becoming part of the crossing."
+      ],
+      "answer": "Tom: One sheep laid down on the grid, and the others used him as a bridge, yes."
+    },
+    {
+      "question_id": "9-04",
+      "episode_number": 9,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Hydrocodone is an opioid that is approximately six times stronger than another common opioid. Who knows their opioids? What is the more common name for hydrocodone?",
+      "clues": [
+        "The more common name is a brand name, rather than a different generic opioid.",
+        "The name can be derived by combining a Roman numeral for six with codeine."
+      ],
+      "answer": "Luke: So that is correct. Basically Vicodin is six times stronger than codeine. So the brand name Vicodin is derived from six times stronger than codeine."
+    },
+    {
+      "question_id": "9-05",
+      "episode_number": 9,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "At 13.557 seconds, a Danish woman holds a particular Guinness World record for running the hundred metres. She is nearly half a second quicker than the male holder for the same record. What's the record?",
+      "clues": [
+        "The record is for a specialized variation of the 100-metre sprint.",
+        "The unusual restriction is part of the event, not an ordinary running-race condition."
+      ],
+      "answer": "Tom: Yes, you're absolutely right. The world record for running a hundred metres in high heels is currently half a second faster for a woman than a man. But I imagine that at some point, someone in this podcast is gonna try and challenge that."
+    },
+    {
+      "question_id": "9-06",
+      "episode_number": 9,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "At Coors Field baseball stadium, most of the seats are dark green. However, the seats in the 20th row of the upper deck are purple. What does this indicate?",
+      "clues": [
+        "The line is specific to Denver, Colorado, rather than a baseball rule.",
+        "The seats mark an elevation landmark associated with the city's nickname."
+      ],
+      "answer": "Corry: Yeah, exactly. And so... The Colorado Rockies used to share the Mile High Stadium with the Denver Broncos, the NFL team. And then they moved to Coors Field, but they've got that line to show where you are when you're a mile above sea level."
+    },
+    {
+      "question_id": "9-07",
+      "episode_number": 9,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "A gang robbed a van full of different bottles of spirits that were destined for use in pubs. Why did they find it very difficult to sell on the illicit goods without raising suspicions?",
+      "clues": [
+        "The bottles were common, inexpensive house spirits that would be unremarkable in a pub.",
+        "A bar fitting used for dispensing spirits changes how the bottles are normally presented."
+      ],
+      "answer": "Tom: Yes, absolutely right. I was hoping the one person who has properly worked in a bar would remember that at some point. Yes, spot on. The labels were upside down. So if you try to go into, you know, your local dodgy, wherever you sell stuff. I don't know, I'm not a criminal. And go, \"Would you like to buy some of these?\" They're gonna go, \"Oh, they're fake. You got the labels on upside down.\" And that is how the story goes."
+    },
+    {
+      "question_id": "9-08",
+      "episode_number": 9,
+      "question_number": 8,
+      "segment_type": "main",
+      "question": "If it rises by a few cents, it can get out of control within milliseconds. If it reaches a dollar, it's a disaster. What is it?",
+      "clues": [
+        "Cents and dollars here are not units of money.",
+        "The measure is used in nuclear physics to describe reactivity; one dollar marks prompt criticality."
+      ],
+      "answer": "Jade: A state called prompt criticality is reached, if the reactivity level reaches one dollar, which means that rate at which fission occurs increases exponentially, releasing more prompt neutrons, which trigger more reactions, and so on."
+    },
+    {
+      "question_id": "8-01",
+      "episode_number": 8,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What's the link between a gallon of water and Jane Austen?",
+      "clues": [
+        "Jane Austen appears on a British banknote.",
+        "A gallon of water weighs almost exactly ten pounds."
+      ],
+      "answer": "Tom: Yeah, I just, I got this question, and I'm like, \"This is, This is gonna make everyone angry.\" And apparently it's mostly just me. Yes, a gallon of water weighs ten pounds. Jane Austen is on the ten pound note. I'm sorry."
+    },
+    {
+      "question_id": "8-02",
+      "episode_number": 8,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "What unusual event happens just before England play Liechtenstein at a soccer match?",
+      "clues": [
+        "The event is part of the pre-match ceremony, not an activity by the crowd.",
+        "England and Liechtenstein use the same tune for their national anthems."
+      ],
+      "answer": "Tom: But yes, the answer is the same national anthem theme is played twice: once for England, once for Liechtenstein, and I just have the horrible feeling that the England fans sing along to both."
+    },
+    {
+      "question_id": "8-03",
+      "episode_number": 8,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "In 1861, a Frenchman won something and became a soldier. In 1891, he won it again and became a painter. What did this famous person win twice?",
+      "clues": [
+        "The man was Claude Monet.",
+        "An unlucky number in the 1861 lottery selected him for military service; a later French National Lottery prize let him leave his job and paint full-time."
+      ],
+      "answer": "Mary: Well, okay, so the answer, Claude Monet, won a lottery twice. Won a lottery twice, not the lottery. In 1861, Claude Monet drew an unlucky number in the lottery system, used to determine who would be chosen for seven years of military service in Algeria. He only served for one year, since he contracted typhoid in 1862, and his art brought him outta the army after that. But in 1891, so 30 years later, he won 100,000 francs in the French National Lottery. This allowed him to quit his job as a messenger and become a painter full-time."
+    },
+    {
+      "question_id": "8-04",
+      "episode_number": 8,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Why did many people, including Franz Kafka, queue up to look at a blank wall?",
+      "clues": [
+        "The wall was at the Louvre and remained blank for roughly a year.",
+        "A famous painting had been stolen from the wall in 1911."
+      ],
+      "answer": "Tom: So yes, for roughly a year, there was a blank wall. This is where the Mona Lisa used to be, and people queued up for it."
+    },
+    {
+      "question_id": "8-05",
+      "episode_number": 8,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In the district of Eyüp — E-Y-U - with a little umlaut - P, I don't know how to pronounce that — in Istanbul, Turkey, there is an old, grand cemetery that houses the graves of rulers, religious leaders, military commanders, intellectuals, and artists. On a hill, just beside here, lies a separate graveyard with blank headstones. What type of people were buried there?",
+      "clues": [
+        "The second cemetery was for people who performed a particular job during the Ottoman era.",
+        "Those workers' families could face grudges from people they had harmed in their work."
+      ],
+      "answer": "Eric: People could only be buried at the executioners' cemetery at night. Their headstones were left blank to reduce the chance of retaliation by the families of any of the people they had killed. A few of the executioners' graves still exist to this day."
+    },
+    {
+      "question_id": "8-06",
+      "episode_number": 8,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "Suzanne Asbury-Oliver can only write about seven letters at a time in the ten minutes available. She must do so in mirror writing, and she finds 'S' and 'W' the hardest. What is her job?",
+      "clues": [
+        "The medium creates a strict time limit, and the letters must be reversed to read correctly from below.",
+        "She writes messages in the sky while flying high-G aerobatic maneuvers."
+      ],
+      "answer": "Tom: You are absolutely right, Eric. Spot on. Suzanne Asbury-Oliver is the only active female professional skywriter. She's been employed to write 'Pepsi' in the sky around America for 25 years, among many other commissions. She has to write them back to front, so they look correct to the people on the ground."
+    },
+    {
+      "question_id": "8-07",
+      "episode_number": 8,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "What did Ronald Reagan do in 1939 that caused his own life to be saved in 1981?",
+      "clues": [
+        "A third party was involved: the Secret Service agent who later helped save Reagan.",
+        "Reagan's acting work inspired that agent to join the Secret Service."
+      ],
+      "answer": "Brady: That apparently was a pretty terrible movie, but it inspired a chap named Jerry Parr to join the Secret Service. And Jerry Parr was the agent that played the crucial role in saving Ronald Reagan's life."
+    },
+    {
+      "question_id": "7-01",
+      "episode_number": 7,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Which American TV show has a version in Azerbaijan called 61!?",
+      "clues": [
+        "The number counts clues in a standard game.",
+        "The format has six categories of five clues, plus a final clue."
+      ],
+      "answer": "Tom: A standard question— A standard game of Jeopardy! has 61 total clues, six categories of five clues, twice, Final Jeopardy at the end. Azerbaijan called it 61!"
+    },
+    {
+      "question_id": "7-02",
+      "episode_number": 7,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1998, many people bought tickets to the Brad Pitt film Meet Joe Black. Handfuls of people walked outta the cinemas across America before the film even began. Why?",
+      "clues": [
+        "The audience was there to see a highly anticipated trailer attached to the film.",
+        "After the trailer played, the fans had no reason to stay for the feature."
+      ],
+      "answer": "Tom: 20th Century Fox attached the trailer for Star Wars: The Phantom Menace to Meet Joe Black. So you had to buy a ticket if you wanted to see the trailer on the big screen. And so the Star Wars fans and the audience just got up and left."
+    },
+    {
+      "question_id": "7-03",
+      "episode_number": 7,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Harking back to its first edition in 1925, which competition's trophy contains a number of gladioli?",
+      "clues": [
+        "The trophy design uses the winning word from the first year.",
+        "The winning word was the name of a flower."
+      ],
+      "answer": "Dani: 1925, the Scripps National Spelling Bee. The winning word was 'gladiolus'."
+    },
+    {
+      "question_id": "7-04",
+      "episode_number": 7,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Around 30 minutes before bedtime, Sophia spreads a light film of cooking oil onto a plate. Why?",
+      "clues": [
+        "Sophia is in Southeast Asia, where mosquitoes are the problem she is addressing.",
+        "She uses the oiled plate as a simple way to catch the insects."
+      ],
+      "answer": "Tom: You get a bit of oil, you put it on a plate, you waft it around, and the mosquitoes stick to it."
+    },
+    {
+      "question_id": "7-05",
+      "episode_number": 7,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In the year 1876, so cast your minds, why did editor Melville Stone — real person, not just a placeholder name — convince local traders to mark their prices ending in \"99 cents\" rather than whole dollars?",
+      "clues": [
+        "The pricing looked cheaper to customers, but that was not Melville Stone's motive.",
+        "His newspaper cost one penny, and he wanted more pennies circulating in the local economy."
+      ],
+      "answer": "Matt: 'cause people— it would look cheaper. And it transpires that's correct. But then Melville's vested interest was to shift copies of their paper, which cost a single penny each. So they were they were trying to get basically people to have more pennies in the economy, and people are more likely to buy things for a penny."
+    },
+    {
+      "question_id": "7-06",
+      "episode_number": 7,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In August 2022, how did a group of Chicago teenagers raise money for charity using 5,000 boxes of Corn Pops and Rice Krispies?",
+      "clues": [
+        "The two cereal brands' boxes are different colors.",
+        "The teens arranged the boxes to make a large Ukrainian flag mosaic, then donated the boxes to a food bank."
+      ],
+      "answer": "Tom: Corn Pops boxes are yellow. Rice Krispies boxes are blue. So they made an enormous Ukrainian flag. Kelloggs provided the boxes free of charge. They were all donated to a food bank afterwards. And it is one of those charity things where: \"We've made a big flag.\" And people give them money 'cause they've made a big flag. They raised $15,000."
+    },
+    {
+      "question_id": "7-07",
+      "episode_number": 7,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "In the 1930s, the American burger chain White Castle hit upon a way to make their stores virtually immune to large rent increases. What was it?",
+      "clues": [
+        "White Castle designed and built its own small restaurants.",
+        "The buildings were prefabricated and could be loaded onto trucks and moved if rent became too high."
+      ],
+      "answer": "Bill: Effectively, yes. They had little prefab tiny restaurants, and if the rent got too high, you could chuck it on the back of a truck, and you could drive it somewhere better."
+    },
+    {
+      "question_id": "6-01",
+      "episode_number": 6,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In which 1972 film does an elderly man go to sleep in Hollywood, but wake up next to Khartoum?",
+      "clues": [
+        "Khartoum is not a place in this riddle; it is the name of a horse.",
+        "The horse appears in a famous scene involving a severed head."
+      ],
+      "answer": "Tom: It doesn't actually involve teleportation. Khartoum was the name of the horse in The Godfather that the guy wakes up next to the head of."
+    },
+    {
+      "question_id": "6-02",
+      "episode_number": 6,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "A real 13th century mystery: a body is found in a rice field with the throat cut. Many field workers owned sharp tools. When asked to lay down their scythes, which all looked identical, the murderer soon knew that the game was up. Why?",
+      "clues": [
+        "Nothing about the scythes looked suspicious to the naked eye.",
+        "After the weapon was cleaned, flies could still detect traces of blood."
+      ],
+      "answer": "Tom: Nahre's got it. Absolutely right. Even though it had been cleaned, it started to attract swarms of flies that could smell just a trace of blood. So goes the story, as handed down from the 13th century. How much of that is true, how much of that is a fable, I don't know. But yes, you absolutely got that right."
+    },
+    {
+      "question_id": "6-03",
+      "episode_number": 6,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Michelle Knapp bought a secondhand car for $300. A few days later, after a 164 mile per hour collision, she was able to sell the damaged car for $25,000 and make a further $50,000 on top. How?",
+      "clues": [
+        "The collision was accidental, and Michelle was at home when it happened.",
+        "A meteorite hit the car; collectors wanted both the damaged car and the meteorite."
+      ],
+      "answer": "Jordan: In 1992, a 26-pound meteorite fell in Peekskill, New York, breaking through the rear corner of the car. Both the damaged Chevy Malibu car and the meteorite itself were sold for large sums to interested collectors."
+    },
+    {
+      "question_id": "6-04",
+      "episode_number": 6,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "What is the very specific connection between the flags of Turkmenistan, the USA, and Brazil?",
+      "clues": [
+        "The connection involves the stars on each flag.",
+        "The stars represent states or regions, and their number reflects divisions within each country."
+      ],
+      "answer": "Tom: You've basically got it there. That's absolutely right. And for the person who knew the least about the flags to suddenly come up with that, you're absolutely right. I'll need to know just a little bit more. Like on the US flag, what do they represent?\nNahre: The 50 states.\nTom: Yes. And if I tell you that there are 27 stars on the Brazilian flag...\nTrace: There are 27 states.\nTom: Yes, there are. And they've also updated that flag over time. There used to be 23, then 22. And Turkmenistan has five of them for exactly the same reason.\nNahre: They all use the word 'state'?\nTom: Five regions. Turkmenistan is not gonna use the same thing, but each star on the flag represents a different region of the country, and at least for two of them, it gets updated over time as that changes."
+    },
+    {
+      "question_id": "6-05",
+      "episode_number": 6,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "What does a ten-pin bowler achieve by rolling a spare, then three strikes, then another spare, across five consecutive frames?",
+      "clues": [
+        "Three consecutive strikes are known as a turkey.",
+        "The score notation puts a slash on either side of the turkey."
+      ],
+      "answer": "Trace: Just to recap, what does a ten-pin bowler achieve by rolling a spare, then three strikes, then another spare across five consecutive frames? They achieve a slash, and then a turkey, and then another slash, or a turkey sandwich."
+    },
+    {
+      "question_id": "6-06",
+      "episode_number": 6,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In the 1830s and early 1840s, why did British \"Third Class\" train carriages have holes in the floor?",
+      "clues": [
+        "Third class carriages had very few amenities, and the holes let water drain away.",
+        "Some early third-class carriages had no roof."
+      ],
+      "answer": "Tom: Third class carriages didn't have a roof. It was just a box with some benches in it. And so that was to let the rain water escape. You're absolutely right."
+    },
+    {
+      "question_id": "6-07",
+      "episode_number": 6,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "How did the Egyptians use a loop of rope with twelve regularly-spaced knots?",
+      "clues": [
+        "It was a construction aid for setting out an angle.",
+        "The twelve knot-spaces form a 3-4-5 triangle, which makes a right angle."
+      ],
+      "answer": "Nahre: It's used as a form of set square. So one angle has three spaces. Another one has four spaces, and then the last angle has five. 'Cause 3 + 4 + 5 = 12."
+    },
+    {
+      "question_id": "5-01",
+      "episode_number": 5,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "What sort of person would be interested in buying exactly 1.91 US dollars?",
+      "clues": [
+        "A full set of US coins adds up to this amount.",
+        "The buyer would be collecting denominations, not exchanging money."
+      ],
+      "answer": "Tom: The answer I've got here is a coin collector. So, yeah, a complete collection of US coins is 1 cent, 5 cent, 10 cent, 25 cent, and then there are half dollar and dollar coins. So there is a bit of obscure knowledge known for this one."
+    },
+    {
+      "question_id": "5-02",
+      "episode_number": 5,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "For a number of years, customers of Kodak were unhappy with seeing a cloudy effect and black spots on their X-ray photographic film. What was the cause of the problem, which proved to be outside of Kodak's control?",
+      "clues": [
+        "Radioactive contamination entered the packaging used for the film.",
+        "The contamination was connected to a secret US nuclear test in New Mexico."
+      ],
+      "answer": "Tom: So yes. Customers of Kodak were unhappy with the cloud effect because the problem outside of Kodak's control was the US government detonating nuclear tests."
+    },
+    {
+      "question_id": "5-03",
+      "episode_number": 5,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "A US company devised its new logo when it had three stores. They planned to update the logo regularly, but soon dropped that idea when they expanded too quickly. Which company was it, and what was the gimmick?",
+      "clues": [
+        "The logo was meant to gain one dot for every new store.",
+        "A domino can show only a limited number of dots."
+      ],
+      "answer": "Rowan: Yep, the dots in the Domino's Pizza logo would've indicated how many stores they had. Currently, it's got the two on one side and the one on the other. And obviously once you get to six on each side, that's as many dots as you can have on a domino, so it would've become very problematic for them."
+    },
+    {
+      "question_id": "5-04",
+      "episode_number": 5,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "A small girl asked her father to take her to the \"arrow park\". After trying all the local playgrounds unsuccessfully, he finally understood that she wanted to go somewhere quite different. Where was that?",
+      "clues": [
+        "The child thought aeroplanes looked like arrows.",
+        "She wanted to watch where the planes landed."
+      ],
+      "answer": "Tom: The arrow thing, it turns out, is actually just a coincidence. You spotted that. The kid just thought that the aeroplanes looked like arrows, so she wanted to see where the arrows landed. The \"arrow park\" was actually the airport."
+    },
+    {
+      "question_id": "5-05",
+      "episode_number": 5,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "So you sit back in your chair, you sip your drink, and you think, \"I'm having a great time here in Vegas.\" But then you start to worry. Some people seem to be getting very lucky in your craps game. How would you quickly and easily tell whether the dice being used were 'loaded'?",
+      "clues": [
+        "The test avoids needing a large number of rolls, and uses the drink already at the table.",
+        "Loaded dice sink or turn to a consistent side in dense, salty water."
+      ],
+      "answer": "Grady: I did a little research and it turns out that not all dice float. And so, a lot of people, as a quick check, they use very salty water that's more dense, to make sure that the dice will float, and if they're loaded, they'll turn to to face a certain direction each time."
+    },
+    {
+      "question_id": "5-06",
+      "episode_number": 5,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "To avoid confusion, which niche industry uses days that start at six o'clock in the morning and end at 59 minutes past 29?",
+      "clues": [
+        "The clock resets to a new day at 6:00 AM, keeping late-night activity with the previous day.",
+        "The convention is used in listings, ratings, and advertising for television."
+      ],
+      "answer": "Tom: If you're watching TV at 2 AM, you're not thinking that tomorrow morning is already here. So for the late night shows and everything like that, for listings, for advertising: they start at 6:00 AM, they go through to 30 o'clock, because that way it works in the computer system without the computer getting confused about the days and which one should assign it to."
+    },
+    {
+      "question_id": "5-07",
+      "episode_number": 5,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "Okay, so from 1789 to 2015, a certain group of French people were forbidden from going on holiday without giving notice to the local authority first and putting up a public notice. What did they do for a living?",
+      "clues": [
+        "The profession served a daily need for people in Paris.",
+        "The notice had to name the nearest rival shop for customers to visit."
+      ],
+      "answer": "Vanessa: You were fully serious and you were correct. Bakers provide a service to the people of Paris, and they need them on a regular basis. So basically laws were put in place after the French Revolution that forbid the owners of bread shops from going on holidays without notifying the local authorities first, and then they also had to put up notices of their holiday in the window. And give the name of the nearest rival bread shop so that customers could go there."
+    },
+    {
+      "question_id": "4-01",
+      "episode_number": 4,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "10, 9, 8, 7, 6... 4, 3, 2, 1. When is a countdown like that used?",
+      "clues": [
+        "The missing number sounds like a word associated with pyrotechnics.",
+        "The countdown is used when explosives or fireworks are involved."
+      ],
+      "answer": "Tom: With explosives experts— I don't know what show it was you were on, Marques. But yes for, anything that's got pyrotechnics or explosives, it is sometimes used as a tradition that you miss the number five just 'cause it sounds like fire."
+    },
+    {
+      "question_id": "4-02",
+      "episode_number": 4,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1976, Steve Jobs avenged his previous employer, Atari, by choosing a specific name for his new company. Why did he pick that name?",
+      "clues": [
+        "Jobs wanted his new company to appear ahead of Atari in alphabetical listings.",
+        "The names share an initial letter, so the second letter determines their order."
+      ],
+      "answer": "Marques: So if you're gonna open up the phone book and look for computer companies, Apple shows up before Atari, because P shows up before T. But they both start with A."
+    },
+    {
+      "question_id": "4-03",
+      "episode_number": 4,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "The organisation '5th Pillar' prints a bank note to dissuade people of India from contributing to a rampant problem. What is this bank note's unique feature?",
+      "clues": [
+        "The organization is a non-government group, and the notes are not ordinary spendable currency.",
+        "The denomination is zero; the notes are offered as a response to bribery and corruption."
+      ],
+      "answer": "Wren: So yeah, the official banknote that they were issuing had zero value because it had zero literally printed on it. It was a zero rupee note. To cut down on corruption."
+    },
+    {
+      "question_id": "4-04",
+      "episode_number": 4,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "The actor Ian McKellen once gave the Pet Shop Boys this bit of celebrity advice: \"When posing in a group photo for the press, always stand on the extreme right.\" Why?",
+      "clues": [
+        "Standing on the group's right puts the person on camera-left.",
+        "Captions often name the person on the left first, and their name is less likely to be cropped."
+      ],
+      "answer": "Tom: Absolutely right. It will say something like, \"Ian McKellen, pictured with...\" And it is this really petty thing that puts your name front and centre in the caption and make sure it doesn't get cut off. Whether that's on like the caption underneath a web picture or something like that, it makes sure you are the star. And the Pet Shop Boys put this in one of their magazines as the advice that Ian McKellen had given them."
+    },
+    {
+      "question_id": "4-05",
+      "episode_number": 4,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "A man looks up into the night sky. As a direct result, he goes on to kill dozens of people. Why?",
+      "clues": [
+        "Seeing the Big Dipper qualified him for a role in the Roman army.",
+        "The constellation includes a close pair of stars used as an ancient eyesight test for archers."
+      ],
+      "answer": "Marques: Yes. So there are parts of the Big Dipper, that was used as a sort of an ancient form of an eye test to become an archer for the Roman army. There are actually some stars that are so close together that if you can tell them apart, then they would say, \"Okay, your eyesight is good enough. You're good to be an archer. Go on and kill dozens now.\""
+    },
+    {
+      "question_id": "4-06",
+      "episode_number": 4,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In September 1970, an aerial photo was taken of the island of Cozo Alcatraz in Cuba. The photo shows a soccer field, tennis court, volleyball courts, and a basketball court. How did that provoke a major crisis?",
+      "clues": [
+        "The sports courts were real, but one item in the list signaled something politically significant.",
+        "The soccer field suggested a Russian presence because the Cuban military played baseball while Russians played soccer."
+      ],
+      "answer": "Tom: The story goes that Henry Kissinger, the National Security Advisor, storms into Nixon's office with this photo, puts it down and says: \"The soccer fields mean war. Cubans play baseball. Russians play soccer.\" And the idea was that there's a soccer pitch there, and the only reason they're gonna build that is if the Russians are coming to Cuba."
+    },
+    {
+      "question_id": "4-07",
+      "episode_number": 4,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "So, the British engineer and manufacturer Matthew Boulton once remarked that it was very appropriate that he was born in the year 1728. Why?",
+      "clues": [
+        "1728 is a dozen cubed.",
+        "There are 1,728 cubic inches in a cubic foot."
+      ],
+      "answer": "Hayley: So engineer Matthew Boulton once remarked that it was very appropriate that he was born in 1728, and that's because he was basically a very nerdy engineer and loved the fact that there are 1,728 cubic inches in a cubic foot."
+    },
+    {
+      "question_id": "3-01",
+      "episode_number": 3,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "Why are Swiss Army knives red?",
+      "clues": [
+        "The color makes the knives easier to spot in an outdoor setting.",
+        "The relevant background is Switzerland's winter landscape."
+      ],
+      "answer": "Tom: Swiss Army knives are red so you can find them in the snow."
+    },
+    {
+      "question_id": "3-02",
+      "episode_number": 3,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "From your seat, you can see a Salt Shaker and a Sea Slug inside a circle. Why?",
+      "clues": [
+        "The setting is a competitive physical event in Japan, viewed from seats around a ring.",
+        "One name is a wrestler's nickname; salt is also literally used in the ring."
+      ],
+      "answer": "Tom: The Sea Slug is one of the wrestlers. The Salt Shaker is either one of the wrestlers or literally the salt shaker. And the circle is the sumo ring."
+    },
+    {
+      "question_id": "3-03",
+      "episode_number": 3,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "Why does a list of number one albums for the official UK music charts have no entry for the year 1959?",
+      "clues": [
+        "The albums were bought and sold normally, and the chart was compiled during 1959.",
+        "One album held the number-one position from late 1958 until March 1960."
+      ],
+      "answer": "Corry: So there was only one particular album, the soundtrack to South Pacific, that was number one for the entirety of the year 1959. So you couldn't add a 'new entry' to that list, because there was no new entry for 1959."
+    },
+    {
+      "question_id": "3-04",
+      "episode_number": 3,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In 2019, people who were looking to improve their drinking habits went to a section of an Asda supermarket in Britain. However, around a third of the people who went were confused — or, at best, amused — when they saw this sign. What was on the sign?",
+      "clues": [
+        "The sign was in Wales and used a Welsh phrase.",
+        "The wording could be read as free alcohol rather than alcohol without alcohol."
+      ],
+      "answer": "Tom: Or, in that region of Wales. 'Cause I know someone's gonna call me out in the statistics on that one. Yeah, I mean, I got nothing to add on that. We have hit every single note on that question very quickly. It was a sign in a Welsh supermarket that said \"free alcohol\" instead of \"alcohol-free\"."
+    },
+    {
+      "question_id": "3-05",
+      "episode_number": 3,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "In The Lord of the Flies by William Golding, the gang of boys on a faraway island start a fire. What's the problem with this scene?",
+      "clues": [
+        "The fire is supposed to be started by focusing sunlight through a lens.",
+        "Piggy is shortsighted, so his glasses have diverging lenses that cannot focus sunlight."
+      ],
+      "answer": "Jade: The problem with the scene was that Piggy was shortsighted, so his strongly diverging lenses wouldn't focus light."
+    },
+    {
+      "question_id": "3-06",
+      "episode_number": 3,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "On Sunday, June 6th, 1841, the famous English painter J.M.W. Turner rode a boat into the Thames and stayed there overnight. Why?",
+      "clues": [
+        "The date coincided with a nationwide event held every ten years.",
+        "Turner wanted to avoid being counted at a fixed address."
+      ],
+      "answer": "Tom: It was a protest against the census. He didn't want to be counted. So he rode out into the middle of the Thames, so he couldn't be counted as staying anywhere."
+    },
+    {
+      "question_id": "3-07",
+      "episode_number": 3,
+      "question_number": 7,
+      "segment_type": "bonus",
+      "question": "For bonus points that we just don't have, 1911. Someone tried the opposite. Does anyone know that story? They definitely wanted to be counted in the census.",
+      "clues": [
+        "The person was suffragette Emily Davison.",
+        "She entered the Houses of Parliament so she could list it as her census-night address."
+      ],
+      "answer": "Tom: No, this was Emily Davison, the suffragette, in 1911...\nTom: ...who snuck into the Houses of Parliament... so that she could put down on the census that that was where she was on the night of the census in 1911."
+    },
+    {
+      "question_id": "3-08",
+      "episode_number": 3,
+      "question_number": 8,
+      "segment_type": "main",
+      "question": "So, a PhD student got two tattoos, one in the middle of each inner forearm. They were circles of different sizes. Why?",
+      "clues": [
+        "The tattoos model two astronomical bodies at their relative sizes.",
+        "Holding the forearms apart demonstrates the relative distance between Earth and the Moon."
+      ],
+      "answer": "Luke: So yes, the sizes, the size difference between the two circles is the relative size between the Earth and the Moon. And exactly like you say, when you hold your arms out aside from each other, that is the relative positions of the Earth and the Moon. So you nailed it, Jade."
+    },
+    {
+      "question_id": "2-01",
+      "episode_number": 2,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "In which specific sport do you not cross the finish line, nor cross the start line either?",
+      "clues": [
+        "In this swimming stroke, competitors start in the water and finish by reaching the end of the pool.",
+        "The bonus discussion also names other sports where the winner moves backward."
+      ],
+      "answer": "Tom: It's backstroke swimming. Because you start in the pool, back of the start line, and you cannot cross it because you just have to hit the end of it."
+    },
+    {
+      "question_id": "2-02",
+      "episode_number": 2,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "In 1988, white T-shirts with a single black stripe diagonally across them began to be sold in Italian markets. Why?",
+      "clues": [
+        "Italy had changed its driving law that year.",
+        "The stripe imitated a seat belt so drivers could appear to comply without wearing one."
+      ],
+      "answer": "Tom: So yes, in 1988, white T-shirts with a single black stripe were sold to try and get around the law on wearing a seatbelt."
+    },
+    {
+      "question_id": "2-03",
+      "episode_number": 2,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "As well as its olives and wine grapes, the residents of ancient Greece also valued another plant — the carob. It is said that its seeds had an unusual property that led to a useful quantity that we use today. What is it?",
+      "clues": [
+        "The seeds were thought to have consistent weights, making them useful to traders.",
+        "The word for the seed is the origin of a jewelry-weight unit."
+      ],
+      "answer": "Eric: So yeah, the carob plant had seeds that are the source of what we now call a carat for measuring diamonds and indirectly gold as well."
+    },
+    {
+      "question_id": "2-04",
+      "episode_number": 2,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "In which common commercial product do 25% of the contents have no effect?",
+      "clues": [
+        "The 25% refers to individual tablets in a package, not inactive ingredients within each one.",
+        "The inactive tablets serve as reminders to keep a daily routine."
+      ],
+      "answer": "Tom: Exactly right. In a 28-day pack of birth control, seven of the pills have no effect. But they are there to remind you to take the daily tablet."
+    },
+    {
+      "question_id": "2-05",
+      "episode_number": 2,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "Okay, so in 1991, a man lost his house and possessions in a large fire that spread through the Oakland Hills in San Francisco. As a direct result, he developed one of the biggest creative successes in history. What was it?",
+      "clues": [
+        "The man was Will Wright, and the event led him to think about setting up a new home.",
+        "His creative success became a major computer-game franchise launched in 2000."
+      ],
+      "answer": "Mary: Yeah, The Sims in general. So Will Wright, creator of The Sims, had already had significant success with titles such as SimCity, SimEarth, and SimFarm. However, when his house burned down, it convinced him of the pleasures of setting up a new home."
+    },
+    {
+      "question_id": "2-06",
+      "episode_number": 2,
+      "question_number": 6,
+      "segment_type": "main",
+      "question": "In 1960, Theodore Maiman defined the strength of these in terms of 'gillettes'. What are they?",
+      "clues": [
+        "The measure was created for a new technology around 1960.",
+        "A Gillette razor blade served as a unit for measuring what the new device could cut through."
+      ],
+      "answer": "Tom: But yes, the very first measurement of laser strength was in 'gillettes', because that was how many razor blades the beam could cut through."
+    },
+    {
+      "question_id": "2-07",
+      "episode_number": 2,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "I'd like to take you all to 2013, when a Chinese man called Mr. Feng hired professional hitmen to kill his 23-year-old son, Xiao. Despite this becoming public knowledge, he was never charged with a crime. What was going on?",
+      "clues": [
+        "The father was frustrated that his son preferred gaming to looking for a job.",
+        "The 'murders' happened in online games, where hired professional gamers repeatedly hunted the son."
+      ],
+      "answer": "Brady: Mr. Feng was worried that despite his son getting good grades, he preferred playing games at home and he wasn't going out looking for a job. So he hired professional gamers to hunt down Xiao online in his favourite games and make his life a misery. However, since Xiao could see the usernames each time he died, he worked out what was going on."
+    },
+    {
+      "question_id": "2-08",
+      "episode_number": 2,
+      "question_number": 8,
+      "segment_type": "bonus",
+      "question": "Very quick, bonus, completely nonexistent points. Any other sports where you normally win by going backwards?",
+      "clues": [
+        "Examples include rowing, tug of war, and high jump."
+      ],
+      "answer": "Tom: Rowing is correct, yes. Also tug of war and high jump. Technically. I mean, you— If you wanna win high jump, you're going backwards."
+    },
+    {
+      "question_id": "1-01",
+      "episode_number": 1,
+      "question_number": 1,
+      "segment_type": "opening_teaser",
+      "question": "If only more people told the truth, more of these would be sold. What are they?",
+      "clues": [
+        "A person's stated age can affect employment or other situations.",
+        "The item is used to mark a birthday."
+      ],
+      "answer": "Tom: The answer is birthday candles. If more people are honest about their age for employment or anything like that, you'll sell a few more candles."
+    },
+    {
+      "question_id": "1-02",
+      "episode_number": 1,
+      "question_number": 2,
+      "segment_type": "main",
+      "question": "An advert featuring a famous painting was placed next to an elevator in an ingenious position. The advert's tagline reads, \"Be born again.\" Who will you become, if just for a moment?",
+      "clues": [
+        "The elevator button was aligned with a famous painted hand.",
+        "The hand belongs to God in Michelangelo's Creation of Adam."
+      ],
+      "answer": "Tom: They took the right-hand half with God, cut that out, and just made the finger touch the elevator button. So when you call the elevator... you were touching fingers with God, if just for a moment."
+    },
+    {
+      "question_id": "1-03",
+      "episode_number": 1,
+      "question_number": 3,
+      "segment_type": "main",
+      "question": "'Police [blank] [blank] Was Accidental.' Which two words have been removed from this newspaper headline from a 1993 film?",
+      "clues": [
+        "The headline appears in Mrs. Doubtfire.",
+        "The blank words turn the headline into a pun about the film's title."
+      ],
+      "answer": "Bill: So yes, the headline from the movie Mrs. Doubtfire was 'Police Doubt Fire Was Accidental.' And I mean, there's a good chance that we could have had Mrs. Policedoubt."
+    },
+    {
+      "question_id": "1-04",
+      "episode_number": 1,
+      "question_number": 4,
+      "segment_type": "main",
+      "question": "Putney Bridge in London is unusual in that it has a church at both ends — All Saints on the north bank of the Thames, and St Mary's on the south bank. How did that come about?",
+      "clues": [
+        "The churches predate the bridge and served separate parishes.",
+        "There was no bridge until 1729; a ferry had not made the two banks one parish."
+      ],
+      "answer": "Tom: Spot on. The churches were built before the bridge. It was two separate parishes, two separate congregations, two separate everythings. There was a worship site on the south bank since the 13th century, on the north bank since the 12th. There wasn't a bridge until 1729. And there was a ferry, but that wasn't enough to make them the same place."
+    },
+    {
+      "question_id": "1-05",
+      "episode_number": 1,
+      "question_number": 5,
+      "segment_type": "main",
+      "question": "There is — you get this for free — There is a mathematical reason why bees make their honeycombs using hexagonal shape cells. The question is, what is that reason?",
+      "clues": [
+        "Bees begin with cylindrical wax cells, which deform as neighboring bees push against one another.",
+        "Hexagons tile space efficiently with a small total perimeter."
+      ],
+      "answer": "Matt: So two bees, or as I mentioned before, not two bees. One bee separated in time, are pushing the wax backwards and forwards, and the stable structure that you end up with is a hexagon. Now, the tessellation thing is also super important, because nature— 'cause bees did that, and evolution was like, \"Good work, bees, you get to live.\" because that is the most efficient way to section space into little areas with the minimal perimeter. The hexagon, can't beat it. And bees have been doing this for millions of years, and we only managed to prove mathematically that that is the best arrangement in 1999."
+    },
+    {
+      "question_id": "1-06",
+      "episode_number": 1,
+      "question_number": 6,
+      "segment_type": "bonus",
+      "question": "Does anyone wanna have a guess, what the end... the other end of the bee tube is? It's a shape we all know and love.",
+      "clues": [
+        "Honeycomb cells meet back-to-back at a non-flat structure.",
+        "The shape is a rhombic dodecahedron, rather than the more efficient form Matt mentions."
+      ],
+      "answer": "Matt: It's actually... I've actually got it behind me. It's been in shot the whole time. There it is. If you were looking at the webcam version, it's a rhombic dodecahedron. Here we go."
+    },
+    {
+      "question_id": "1-07",
+      "episode_number": 1,
+      "question_number": 7,
+      "segment_type": "main",
+      "question": "At the 1924 Olympic Games, the American athlete Robert LeGendre set a world record with a long jump of 7.76 metres, which no one surpassed at the event. However, he only received a bronze medal for his efforts. Why?",
+      "clues": [
+        "The long jump was one event in a five-event pentathlon.",
+        "LeGendre placed third overall despite setting the long-jump record, and did not qualify for the separate long-jump event."
+      ],
+      "answer": "Tom: Yeah. And you are absolutely right. He was competing in the five event pentathlon. With everything taken into account, he came third. but he casually broke the world record along the way."
+    },
+    {
+      "question_id": "1-08",
+      "episode_number": 1,
+      "question_number": 8,
+      "segment_type": "main",
+      "question": "So, some time ago, you could try to purchase two items from Rotunden, a Danish supermarket. Excuse my pronunciation, I don't know that much Danish. One would cost you the equivalent of six dollars, while the other cost $150, even though both items were completely identical. Why?",
+      "clues": [
+        "The price difference was an anti-hoarding measure introduced early in 2020.",
+        "The supermarket made the first bottle of hand sanitizer inexpensive and subsequent bottles much more costly."
+      ],
+      "answer": "Dani: Absolutely. You're quite right. So fed up with people hoarding hand sanitizer at the height of the pandemic, This supermarket put up a sign saying, \"First bottle of hand sanitizer costs 40 Danish kroner, and all the subsequent ones that you bought, 1000 Danish croner.\""
     }
   ]
 };
